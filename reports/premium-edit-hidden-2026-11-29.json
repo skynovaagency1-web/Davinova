@@ -1,0 +1,444 @@
+{
+ "date": "2026-11-29",
+ "note": "Premium edit: hidden by owner request. Undo: put cutout back in manifest.json and drop id from rejects.json.",
+ "items": [
+  {
+   "id": "cj-1714470728747192320",
+   "title": "Casual Elegant Short Trench",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1714470728747192320.webp"
+  },
+  {
+   "id": "cj-1469281669281353728",
+   "title": "Chain Bridal Jewelry Luxury High-End Zircon Headband",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1469281669281353728.webp"
+  },
+  {
+   "id": "cj-1435126884223553536",
+   "title": "Creative Colorful Flannel Leaf Headband",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1435126884223553536.webp"
+  },
+  {
+   "id": "cj-1505105554589626368",
+   "title": "Style Baroque Colored Diamond Headband",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1505105554589626368.webp"
+  },
+  {
+   "id": "cj-2410281340461610700",
+   "title": "French Pinstripe Wool Blend Suit Coat",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2410281340461610700.float.webp"
+  },
+  {
+   "id": "cj-2512110814371623800",
+   "title": "Plaid Wool Blend Skirt",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2512110814371623800.float.webp"
+  },
+  {
+   "id": "cj-2605150901471635200",
+   "title": "Winter Stylish and Elegant Short Wool-Blend Coat",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2605150901471635200.float.webp"
+  },
+  {
+   "id": "cj-2505200244321629400",
+   "title": "Lapel Slim-Fit Long Sleeve Denim Dress",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-2505200244321629400.webp"
+  },
+  {
+   "id": "cj-2503180334101601800",
+   "title": "Slim Fit Slimming Belly-Covering Sheath Denim Dress",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-2503180334101601800.webp"
+  },
+  {
+   "id": "cj-1407250288687058944",
+   "title": "Wedding Dress",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1407250288687058944.webp"
+  },
+  {
+   "id": "cj-1433380074790457344",
+   "title": "Hair Accessories Fabric Diamond Headband",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1433380074790457344.webp"
+  },
+  {
+   "id": "cj-1421291590357487616",
+   "title": "Styling Hair Accessories Headband",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1421291590357487616.webp"
+  },
+  {
+   "id": "cj-1494592052560793600",
+   "title": "Wide Brim Rhinestone Headband",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1494592052560793600.webp"
+  },
+  {
+   "id": "cj-1660474253105442816",
+   "title": "Crystal Headband",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1660474253105442816.webp"
+  },
+  {
+   "id": "cj-1366309799796543488",
+   "title": "Baroque Vintage Bridal Headdress Crystal Handmade Headband",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1366309799796543488.webp"
+  },
+  {
+   "id": "cj-2507110633381615900",
+   "title": "Elegant Green V-Neck Slim Suit",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2507110633381615900.float.webp"
+  },
+  {
+   "id": "cj-2096782544803352578",
+   "title": "Summer Holiday Chiffon Set",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2096782544803352578.webp"
+  },
+  {
+   "id": "cj-2502210239281629900",
+   "title": "Pearl Chiffon Cape Sleeve Wrapped Hip Dress",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2502210239281629900.webp"
+  },
+  {
+   "id": "cj-2501210804021609600",
+   "title": "Winter Temperament Korean Style Woolen Coat",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2501210804021609600.float.webp"
+  },
+  {
+   "id": "cj-2412280633341628300",
+   "title": "Stand Collar Single-Breasted Ruffled Short Coat",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2412280633341628300.float.webp"
+  },
+  {
+   "id": "cj-1795693890876481536",
+   "title": "High Slit Denim Skirt",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-1795693890876481536.webp"
+  },
+  {
+   "id": "cj-2406130317581628200",
+   "title": "Stretch Denim Skirt",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-2406130317581628200.webp"
+  },
+  {
+   "id": "cj-2503120704041613600",
+   "title": "Cargo Pocket Long Tether Short Skirt",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-2503120704041613600.webp"
+  },
+  {
+   "id": "cj-2412170243521600900",
+   "title": "Long Skirt",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-2412170243521600900.webp"
+  },
+  {
+   "id": "cj-2501242307171618700",
+   "title": "Cashmere Knitted Skirt",
+   "reason": "category: womens-sweaters",
+   "cutout": "/cutouts/cj-2501242307171618700.float.webp"
+  },
+  {
+   "id": "cj-2505240529561623600",
+   "title": "Office Elegant Lapel Single Breasted Denim Dress",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-2505240529561623600.webp"
+  },
+  {
+   "id": "cj-1800195481252286464",
+   "title": "Sleeveless Denim Dress",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-1800195481252286464.webp"
+  },
+  {
+   "id": "cj-2501140900141605900",
+   "title": "Fragrance Can Be Praised Long Sleeve Dress",
+   "reason": "category: womens-sweaters",
+   "cutout": "/cutouts/cj-2501140900141605900.webp"
+  },
+  {
+   "id": "cj-2507080346301618800",
+   "title": "Washed Loose Casual Denim Dress",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-2507080346301618800.webp"
+  },
+  {
+   "id": "cj-2505290923491608900",
+   "title": "Plus Size Clothing Lace Hooded Denim Dress",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-2505290923491608900.webp"
+  },
+  {
+   "id": "cj-2609160849171633000",
+   "title": "Evening Clutch",
+   "reason": "cheap-looking bag (clutches)",
+   "cutout": "/cutouts/cj-2609160849171633000.webp"
+  },
+  {
+   "id": "cj-1515263536216420352",
+   "title": "Bear Diamond Party Clutch",
+   "reason": "cheap-looking bag (clutches)",
+   "cutout": "/cutouts/cj-1515263536216420352.webp"
+  },
+  {
+   "id": "cj-1518846341571686400",
+   "title": "Diamond Cutout Leaf Evening Cheongsam Party Clutch",
+   "reason": "cheap-looking bag (clutches)",
+   "cutout": "/cutouts/cj-1518846341571686400.webp"
+  },
+  {
+   "id": "cj-1512727023033266176",
+   "title": "Empty Metal Diamond Clutch",
+   "reason": "cheap-looking bag (clutches)",
+   "cutout": "/cutouts/cj-1512727023033266176.webp"
+  },
+  {
+   "id": "cj-1521002367993524224",
+   "title": "Shaped Diamond Evening Clutch",
+   "reason": "cheap-looking bag (clutches)",
+   "cutout": "/cutouts/cj-1521002367993524224.webp"
+  },
+  {
+   "id": "cj-2E3329CE-E21E-4A31-8F69-81872451DDD1",
+   "title": "Leather Long Multi-Card Large Capacity Clutch",
+   "reason": "cheap-looking bag (clutches)",
+   "cutout": "/cutouts/cj-2E3329CE-E21E-4A31-8F69-81872451DDD1.webp"
+  },
+  {
+   "id": "cj-2610110813221628300",
+   "title": "Soft Leather Crocodile-Pattern Crossbody Tote Bag",
+   "reason": "cheap-looking bag (totes)",
+   "cutout": "/cutouts/cj-2610110813221628300.webp"
+  },
+  {
+   "id": "cj-2604260615141627200",
+   "title": "Retro Crossbody",
+   "reason": "cheap-looking bag (totes)",
+   "cutout": "/cutouts/cj-2604260615141627200.webp"
+  },
+  {
+   "id": "cj-2607070853511612201",
+   "title": "Luxury One-Shoulder Tote Bag",
+   "reason": "cheap-looking bag (totes)",
+   "cutout": "/cutouts/cj-2607070853511612201.webp"
+  },
+  {
+   "id": "cj-1787726289885995008",
+   "title": "High-Grade Tote Bag",
+   "reason": "cheap-looking bag (totes)",
+   "cutout": "/cutouts/cj-1787726289885995008.webp"
+  },
+  {
+   "id": "cj-1401364227796635648",
+   "title": "Sweet Handbag",
+   "reason": "cheap-looking bag (totes)",
+   "cutout": "/cutouts/cj-1401364227796635648.webp"
+  },
+  {
+   "id": "cj-2503220505301627600",
+   "title": "Genuine Leather Bag",
+   "reason": "cheap-looking bag (totes)",
+   "cutout": "/cutouts/cj-2503220505301627600.webp"
+  },
+  {
+   "id": "cj-2610190959201605000",
+   "title": "Personalized PU Leather Tote Bag",
+   "reason": "cheap-looking bag (totes)",
+   "cutout": "/cutouts/cj-2610190959201605000.webp"
+  },
+  {
+   "id": "cj-1710109066624126976",
+   "title": "Down Handbag",
+   "reason": "cheap-looking bag (totes)",
+   "cutout": "/cutouts/cj-1710109066624126976.webp"
+  },
+  {
+   "id": "cj-2604230842221620800",
+   "title": "Heavy-Embroidered Shiny Champagne Bottle Rhinestone Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-2604230842221620800.webp"
+  },
+  {
+   "id": "cj-1511162781737955328",
+   "title": "Rhinestone Hand Carry Diamond Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1511162781737955328.webp"
+  },
+  {
+   "id": "cj-1629091921635323904",
+   "title": "Kitty Rhinestone Stranded Crystal Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1629091921635323904.webp"
+  },
+  {
+   "id": "cj-2508270945331604500",
+   "title": "Bow Diamond Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-2508270945331604500.webp"
+  },
+  {
+   "id": "cj-1458315532662083584",
+   "title": "Tortoiseshell Simple Square Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1458315532662083584.webp"
+  },
+  {
+   "id": "cj-1520298950446821376",
+   "title": "Tiger Rhinestone Metal Crystal Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1520298950446821376.webp"
+  },
+  {
+   "id": "cj-1450667545186144256",
+   "title": "Banquet Clutch",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1450667545186144256.webp"
+  },
+  {
+   "id": "cj-1562405862327726080",
+   "title": "Rhinestone Clutch",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1562405862327726080.webp"
+  },
+  {
+   "id": "cj-EA9EA9C9-BE61-4E83-BAC9-D7F3901ED233",
+   "title": "Hot Drilling Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-EA9EA9C9-BE61-4E83-BAC9-D7F3901ED233.webp"
+  },
+  {
+   "id": "cj-1483838572850188288",
+   "title": "Gemstone Pendant",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1483838572850188288.webp"
+  },
+  {
+   "id": "cj-2093369688349126658",
+   "title": "Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-2093369688349126658.webp"
+  },
+  {
+   "id": "cj-1658338395686449152",
+   "title": "Luxury Round Ball Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1658338395686449152.webp"
+  },
+  {
+   "id": "cj-1421734782781493248",
+   "title": "Rainbow Gradient Diamond Luxury Party Clutch",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1421734782781493248.webp"
+  },
+  {
+   "id": "cj-1416305498055118848",
+   "title": "Green Acrylic Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1416305498055118848.webp"
+  },
+  {
+   "id": "cj-1541357362521583616",
+   "title": "Violin Diamond Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1541357362521583616.webp"
+  },
+  {
+   "id": "cj-1517423803612278784",
+   "title": "Tiger Rhinestone Evening Clutch",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1517423803612278784.webp"
+  },
+  {
+   "id": "cj-1649354137701720064",
+   "title": "High-End and Stylish Leather Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-1649354137701720064.webp"
+  },
+  {
+   "id": "cj-1431428454728994816",
+   "title": "Leather Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-1431428454728994816.webp"
+  },
+  {
+   "id": "cj-1399575997552136192",
+   "title": "Diagonal Bag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-1399575997552136192.webp"
+  },
+  {
+   "id": "cj-1463443960637820928",
+   "title": "Shoulder Bag Pattern Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-1463443960637820928.webp"
+  },
+  {
+   "id": "cj-1429978962079125504",
+   "title": "Double Shoulder Strap Diagonal Shoulder Bag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-1429978962079125504.webp"
+  },
+  {
+   "id": "cj-2601260928291630700",
+   "title": "Premium-Look Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-2601260928291630700.webp"
+  },
+  {
+   "id": "cj-2406090140391600300",
+   "title": "Genuine Leather High-Grade Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-2406090140391600300.webp"
+  },
+  {
+   "id": "cj-2508180306131602000",
+   "title": "Denim Series Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-2508180306131602000.webp"
+  },
+  {
+   "id": "cj-2605140740331623300",
+   "title": "Genuine Leather Vintage Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-2605140740331623300.webp"
+  },
+  {
+   "id": "cj-2603251224331638700",
+   "title": "Genuine Leather Tote Bag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-2603251224331638700.webp"
+  },
+  {
+   "id": "cj-1503241912877330432",
+   "title": "Cowhide All Match Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-1503241912877330432.webp"
+  },
+  {
+   "id": "cj-1526812694324719616",
+   "title": "Travel Top Layer Cowhide Large Capacity Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-1526812694324719616.webp"
+  },
+  {
+   "id": "cj-2409200711081620900",
+   "title": "Leather Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-2409200711081620900.webp"
+  }
+ ]
+}
