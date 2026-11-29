@@ -1,7 +1,8 @@
 /**
  * Where we deliver (owner's rules, 2026-11-20) and the EU switch.
  *
- * - Worldwide by default: every destination Stripe Checkout can ship to, minus the blocked list.
+ * - Outside the EU, only the countries listed in STRIPE_SHIPPING_COUNTRIES (comma-separated) open: the ones whose CJ
+ *   shipping we have costed (owner, 2026-11-29). Left empty, every destination Stripe can ship to opens, minus the blocked list.
  * - Blocked: GB until UK VAT registration; sanctioned countries; countries where parcels are often refused at customs.
  * - The 27 EU countries only open once IOSS is set up: EU_SALES_OPEN=true and IOSS_NUMBER=IM + 10 digits in Cloudflare.
  *   IOSS_NUMBER is server-only: it is sent to CJ for EU parcels and never to the browser, emails or invoices.
@@ -27,7 +28,7 @@ const STRIPE_SHIPPABLE = (
   'TL TM TN TO TR TT TV TW TZ UA UG US UY UZ VA VC VE VG VN VU WF WS XK YT ZA ZM ZW'
 ).split(' ');
 
-export interface EuEnv { EU_SALES_OPEN?: string; IOSS_NUMBER?: string }
+export interface EuEnv { EU_SALES_OPEN?: string; IOSS_NUMBER?: string; STRIPE_SHIPPING_COUNTRIES?: string }
 
 /** A valid IOSS number looks like IM + 10 digits. Server-side only. */
 export function iossNumber(env: EuEnv): string {
@@ -41,6 +42,18 @@ export function euSalesOpen(env: EuEnv): boolean {
 }
 
 
+/** The owner's list of costed non-EU countries, or null when none is set (worldwide). */
+function allowList(env: EuEnv): Set<string> | null {
+  const codes = (env.STRIPE_SHIPPING_COUNTRIES || '').split(',').map((code) => code.trim().toUpperCase()).filter(Boolean);
+  return codes.length ? new Set(codes) : null;
+}
+
+/** Outside the EU: on the owner's list (when one is set). EU countries follow the EU switch instead. */
+function listed(env: EuEnv, code: string): boolean {
+  const list = allowList(env);
+  return !list || isEuDelivery(code) || list.has(code);
+}
+
 export function isBlocked(code: string): boolean {
   return Object.hasOwn(BLOCKED_COUNTRIES, code.toUpperCase());
 }
@@ -48,7 +61,7 @@ export function isBlocked(code: string): boolean {
 /** Every country checkout offers right now. */
 export function servedCountries(env: EuEnv): string[] {
   const open = euSalesOpen(env);
-  return STRIPE_SHIPPABLE.filter((code) => !isBlocked(code) && (open || !isEuDelivery(code)));
+  return STRIPE_SHIPPABLE.filter((code) => !isBlocked(code) && listed(env, code) && (open || !isEuDelivery(code)));
 }
 
 /** Why a destination can't be used, or '' when it can. Used to reject at the checkout API. */
@@ -57,6 +70,6 @@ export function destinationProblem(env: EuEnv, code: string): string {
   if (!/^[A-Z]{2}$/.test(country)) return 'Choose the country we deliver to.';
   if (isBlocked(country)) return 'We don’t deliver to this country at the moment.';
   if (isEuDelivery(country) && !euSalesOpen(env)) return 'Delivery to the EU opens soon.';
-  if (!STRIPE_SHIPPABLE.includes(country)) return 'We don’t deliver to this country at the moment.';
+  if (!STRIPE_SHIPPABLE.includes(country) || !listed(env, country)) return 'We don’t deliver to this country at the moment.';
   return '';
 }

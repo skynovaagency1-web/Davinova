@@ -28,6 +28,16 @@ describe('EU switch', () => {
     expect(open).toContain('FR');
     expect(open.length - closed.length).toBe(27);
   });
+  it('opens only the costed countries when the owner lists them', () => {
+    const env = { STRIPE_SHIPPING_COUNTRIES: 'US, ca,NZ,AE' };
+    expect(servedCountries(env)).toEqual(['AE', 'CA', 'NZ', 'US']);
+    expect(destinationProblem(env, 'AU')).toMatch(/don’t deliver/);
+    expect(destinationProblem(env, 'CA')).toBe('');
+    expect(destinationProblem(env, 'FR')).toMatch(/EU opens soon/);
+    const open = { ...env, EU_SALES_OPEN: 'true', IOSS_NUMBER: 'IM2500000001' };
+    expect(servedCountries(open)).toContain('FR');
+    expect(destinationProblem(open, 'FR')).toBe('');
+  });
   it('rejects blocked and closed destinations at the API', () => {
     expect(destinationProblem({}, 'GB')).toMatch(/don’t deliver/);
     expect(destinationProblem({}, 'RU')).toMatch(/don’t deliver/);

@@ -1,6 +1,6 @@
-/** Delivery promise from the Shipping page: 1–3 days to prepare, then about 7–15 business days on the way. */
+/** Delivery promise from the Shipping page: most orders arrive 7–15 business days after payment (1–3 days to prepare, then about 6–12 on the way). */
 export const PREP_DAYS = [1, 3] as const;
-export const TRANSIT_BUSINESS_DAYS = [7, 15] as const;
+export const TRANSIT_BUSINESS_DAYS = [6, 12] as const;
 
 function addBusinessDays(from: Date, days: number) {
   const date = new Date(from);
