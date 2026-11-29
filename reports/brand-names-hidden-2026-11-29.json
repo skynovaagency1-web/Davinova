@@ -1,0 +1,21 @@
+{
+  "reason": "Real brand names in titles (trademark risk), hidden 2026-11-29 from the launch-readiness audit. Undo: put each cutout back in manifest.json and remove the id from rejects.json.",
+  "hidden": {
+    "cj-1391994136000860160": {
+      "title": "Johnature Vintage Genuine Leather Bag",
+      "cutout": "/cutouts/cj-1391994136000860160.webp"
+    },
+    "cj-90183E35-12B2-4599-94F7-286C1F843DEC": {
+      "title": "Pagani Steel Band Mechanical Watch",
+      "cutout": "/cutouts/cj-90183E35-12B2-4599-94F7-286C1F843DEC.webp"
+    },
+    "cj-1384050785503023104": {
+      "title": "LIGE Cool Business Waterproof Quartz Watch",
+      "cutout": "/cutouts/cj-1384050785503023104.webp"
+    },
+    "cj-2097164133573353474": {
+      "title": "Chanel-Inspired Jacket",
+      "cutout": "/cutouts/cj-2097164133573353474.webp"
+    }
+  }
+}
