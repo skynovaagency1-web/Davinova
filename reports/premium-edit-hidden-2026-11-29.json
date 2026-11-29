@@ -1,0 +1,3168 @@
+{
+ "date": "2026-11-29",
+ "note": "Premium edit: hidden by owner request. Undo: put cutout back in manifest.json and drop id from rejects.json. Men: casual items + watches outside the hand-picked best 30.",
+ "items": [
+  {
+   "id": "cj-1714470728747192320",
+   "title": "Casual Elegant Short Trench",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1714470728747192320.webp"
+  },
+  {
+   "id": "cj-1469281669281353728",
+   "title": "Chain Bridal Jewelry Luxury High-End Zircon Headband",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1469281669281353728.webp"
+  },
+  {
+   "id": "cj-1435126884223553536",
+   "title": "Creative Colorful Flannel Leaf Headband",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1435126884223553536.webp"
+  },
+  {
+   "id": "cj-1505105554589626368",
+   "title": "Style Baroque Colored Diamond Headband",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1505105554589626368.webp"
+  },
+  {
+   "id": "cj-2410281340461610700",
+   "title": "French Pinstripe Wool Blend Suit Coat",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2410281340461610700.float.webp"
+  },
+  {
+   "id": "cj-2512110814371623800",
+   "title": "Plaid Wool Blend Skirt",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2512110814371623800.float.webp"
+  },
+  {
+   "id": "cj-2605150901471635200",
+   "title": "Winter Stylish and Elegant Short Wool-Blend Coat",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2605150901471635200.float.webp"
+  },
+  {
+   "id": "cj-2505200244321629400",
+   "title": "Lapel Slim-Fit Long Sleeve Denim Dress",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-2505200244321629400.webp"
+  },
+  {
+   "id": "cj-2503180334101601800",
+   "title": "Slim Fit Slimming Belly-Covering Sheath Denim Dress",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-2503180334101601800.webp"
+  },
+  {
+   "id": "cj-1407250288687058944",
+   "title": "Wedding Dress",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1407250288687058944.webp"
+  },
+  {
+   "id": "cj-1433380074790457344",
+   "title": "Hair Accessories Fabric Diamond Headband",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1433380074790457344.webp"
+  },
+  {
+   "id": "cj-1421291590357487616",
+   "title": "Styling Hair Accessories Headband",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1421291590357487616.webp"
+  },
+  {
+   "id": "cj-1494592052560793600",
+   "title": "Wide Brim Rhinestone Headband",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1494592052560793600.webp"
+  },
+  {
+   "id": "cj-1660474253105442816",
+   "title": "Crystal Headband",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1660474253105442816.webp"
+  },
+  {
+   "id": "cj-1366309799796543488",
+   "title": "Baroque Vintage Bridal Headdress Crystal Handmade Headband",
+   "reason": "category: hair-and-accessories",
+   "cutout": "/cutouts/cj-1366309799796543488.webp"
+  },
+  {
+   "id": "cj-2507110633381615900",
+   "title": "Elegant Green V-Neck Slim Suit",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2507110633381615900.float.webp"
+  },
+  {
+   "id": "cj-2096782544803352578",
+   "title": "Summer Holiday Chiffon Set",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2096782544803352578.webp"
+  },
+  {
+   "id": "cj-2502210239281629900",
+   "title": "Pearl Chiffon Cape Sleeve Wrapped Hip Dress",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2502210239281629900.webp"
+  },
+  {
+   "id": "cj-2501210804021609600",
+   "title": "Winter Temperament Korean Style Woolen Coat",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2501210804021609600.float.webp"
+  },
+  {
+   "id": "cj-2412280633341628300",
+   "title": "Stand Collar Single-Breasted Ruffled Short Coat",
+   "reason": "category: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2412280633341628300.float.webp"
+  },
+  {
+   "id": "cj-1795693890876481536",
+   "title": "High Slit Denim Skirt",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-1795693890876481536.webp"
+  },
+  {
+   "id": "cj-2406130317581628200",
+   "title": "Stretch Denim Skirt",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-2406130317581628200.webp"
+  },
+  {
+   "id": "cj-2503120704041613600",
+   "title": "Cargo Pocket Long Tether Short Skirt",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-2503120704041613600.webp"
+  },
+  {
+   "id": "cj-2412170243521600900",
+   "title": "Long Skirt",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-2412170243521600900.webp"
+  },
+  {
+   "id": "cj-2501242307171618700",
+   "title": "Cashmere Knitted Skirt",
+   "reason": "category: womens-sweaters",
+   "cutout": "/cutouts/cj-2501242307171618700.float.webp"
+  },
+  {
+   "id": "cj-2505240529561623600",
+   "title": "Office Elegant Lapel Single Breasted Denim Dress",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-2505240529561623600.webp"
+  },
+  {
+   "id": "cj-1800195481252286464",
+   "title": "Sleeveless Denim Dress",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-1800195481252286464.webp"
+  },
+  {
+   "id": "cj-2501140900141605900",
+   "title": "Fragrance Can Be Praised Long Sleeve Dress",
+   "reason": "category: womens-sweaters",
+   "cutout": "/cutouts/cj-2501140900141605900.webp"
+  },
+  {
+   "id": "cj-2507080346301618800",
+   "title": "Washed Loose Casual Denim Dress",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-2507080346301618800.webp"
+  },
+  {
+   "id": "cj-2505290923491608900",
+   "title": "Plus Size Clothing Lace Hooded Denim Dress",
+   "reason": "category: womens-denim",
+   "cutout": "/cutouts/cj-2505290923491608900.webp"
+  },
+  {
+   "id": "cj-2609160849171633000",
+   "title": "Evening Clutch",
+   "reason": "cheap-looking bag (clutches)",
+   "cutout": "/cutouts/cj-2609160849171633000.webp"
+  },
+  {
+   "id": "cj-1515263536216420352",
+   "title": "Bear Diamond Party Clutch",
+   "reason": "cheap-looking bag (clutches)",
+   "cutout": "/cutouts/cj-1515263536216420352.webp"
+  },
+  {
+   "id": "cj-1518846341571686400",
+   "title": "Diamond Cutout Leaf Evening Cheongsam Party Clutch",
+   "reason": "cheap-looking bag (clutches)",
+   "cutout": "/cutouts/cj-1518846341571686400.webp"
+  },
+  {
+   "id": "cj-1512727023033266176",
+   "title": "Empty Metal Diamond Clutch",
+   "reason": "cheap-looking bag (clutches)",
+   "cutout": "/cutouts/cj-1512727023033266176.webp"
+  },
+  {
+   "id": "cj-1521002367993524224",
+   "title": "Shaped Diamond Evening Clutch",
+   "reason": "cheap-looking bag (clutches)",
+   "cutout": "/cutouts/cj-1521002367993524224.webp"
+  },
+  {
+   "id": "cj-2E3329CE-E21E-4A31-8F69-81872451DDD1",
+   "title": "Leather Long Multi-Card Large Capacity Clutch",
+   "reason": "cheap-looking bag (clutches)",
+   "cutout": "/cutouts/cj-2E3329CE-E21E-4A31-8F69-81872451DDD1.webp"
+  },
+  {
+   "id": "cj-2610110813221628300",
+   "title": "Soft Leather Crocodile-Pattern Crossbody Tote Bag",
+   "reason": "cheap-looking bag (totes)",
+   "cutout": "/cutouts/cj-2610110813221628300.webp"
+  },
+  {
+   "id": "cj-2604260615141627200",
+   "title": "Retro Crossbody",
+   "reason": "cheap-looking bag (totes)",
+   "cutout": "/cutouts/cj-2604260615141627200.webp"
+  },
+  {
+   "id": "cj-2607070853511612201",
+   "title": "Luxury One-Shoulder Tote Bag",
+   "reason": "cheap-looking bag (totes)",
+   "cutout": "/cutouts/cj-2607070853511612201.webp"
+  },
+  {
+   "id": "cj-1787726289885995008",
+   "title": "High-Grade Tote Bag",
+   "reason": "cheap-looking bag (totes)",
+   "cutout": "/cutouts/cj-1787726289885995008.webp"
+  },
+  {
+   "id": "cj-1401364227796635648",
+   "title": "Sweet Handbag",
+   "reason": "cheap-looking bag (totes)",
+   "cutout": "/cutouts/cj-1401364227796635648.webp"
+  },
+  {
+   "id": "cj-2503220505301627600",
+   "title": "Genuine Leather Bag",
+   "reason": "cheap-looking bag (totes)",
+   "cutout": "/cutouts/cj-2503220505301627600.webp"
+  },
+  {
+   "id": "cj-2610190959201605000",
+   "title": "Personalized PU Leather Tote Bag",
+   "reason": "cheap-looking bag (totes)",
+   "cutout": "/cutouts/cj-2610190959201605000.webp"
+  },
+  {
+   "id": "cj-1710109066624126976",
+   "title": "Down Handbag",
+   "reason": "cheap-looking bag (totes)",
+   "cutout": "/cutouts/cj-1710109066624126976.webp"
+  },
+  {
+   "id": "cj-2604230842221620800",
+   "title": "Heavy-Embroidered Shiny Champagne Bottle Rhinestone Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-2604230842221620800.webp"
+  },
+  {
+   "id": "cj-1511162781737955328",
+   "title": "Rhinestone Hand Carry Diamond Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1511162781737955328.webp"
+  },
+  {
+   "id": "cj-1629091921635323904",
+   "title": "Kitty Rhinestone Stranded Crystal Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1629091921635323904.webp"
+  },
+  {
+   "id": "cj-2508270945331604500",
+   "title": "Bow Diamond Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-2508270945331604500.webp"
+  },
+  {
+   "id": "cj-1458315532662083584",
+   "title": "Tortoiseshell Simple Square Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1458315532662083584.webp"
+  },
+  {
+   "id": "cj-1520298950446821376",
+   "title": "Tiger Rhinestone Metal Crystal Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1520298950446821376.webp"
+  },
+  {
+   "id": "cj-1450667545186144256",
+   "title": "Banquet Clutch",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1450667545186144256.webp"
+  },
+  {
+   "id": "cj-1562405862327726080",
+   "title": "Rhinestone Clutch",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1562405862327726080.webp"
+  },
+  {
+   "id": "cj-EA9EA9C9-BE61-4E83-BAC9-D7F3901ED233",
+   "title": "Hot Drilling Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-EA9EA9C9-BE61-4E83-BAC9-D7F3901ED233.webp"
+  },
+  {
+   "id": "cj-1483838572850188288",
+   "title": "Gemstone Pendant",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1483838572850188288.webp"
+  },
+  {
+   "id": "cj-2093369688349126658",
+   "title": "Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-2093369688349126658.webp"
+  },
+  {
+   "id": "cj-1658338395686449152",
+   "title": "Luxury Round Ball Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1658338395686449152.webp"
+  },
+  {
+   "id": "cj-1421734782781493248",
+   "title": "Rainbow Gradient Diamond Luxury Party Clutch",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1421734782781493248.webp"
+  },
+  {
+   "id": "cj-1416305498055118848",
+   "title": "Green Acrylic Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1416305498055118848.webp"
+  },
+  {
+   "id": "cj-1541357362521583616",
+   "title": "Violin Diamond Evening Bag",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1541357362521583616.webp"
+  },
+  {
+   "id": "cj-1517423803612278784",
+   "title": "Tiger Rhinestone Evening Clutch",
+   "reason": "cheap-looking bag (evening-bags)",
+   "cutout": "/cutouts/cj-1517423803612278784.webp"
+  },
+  {
+   "id": "cj-1649354137701720064",
+   "title": "High-End and Stylish Leather Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-1649354137701720064.webp"
+  },
+  {
+   "id": "cj-1431428454728994816",
+   "title": "Leather Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-1431428454728994816.webp"
+  },
+  {
+   "id": "cj-1399575997552136192",
+   "title": "Diagonal Bag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-1399575997552136192.webp"
+  },
+  {
+   "id": "cj-1463443960637820928",
+   "title": "Shoulder Bag Pattern Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-1463443960637820928.webp"
+  },
+  {
+   "id": "cj-1429978962079125504",
+   "title": "Double Shoulder Strap Diagonal Shoulder Bag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-1429978962079125504.webp"
+  },
+  {
+   "id": "cj-2601260928291630700",
+   "title": "Premium-Look Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-2601260928291630700.webp"
+  },
+  {
+   "id": "cj-2406090140391600300",
+   "title": "Genuine Leather High-Grade Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-2406090140391600300.webp"
+  },
+  {
+   "id": "cj-2508180306131602000",
+   "title": "Denim Series Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-2508180306131602000.webp"
+  },
+  {
+   "id": "cj-2605140740331623300",
+   "title": "Genuine Leather Vintage Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-2605140740331623300.webp"
+  },
+  {
+   "id": "cj-2603251224331638700",
+   "title": "Genuine Leather Tote Bag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-2603251224331638700.webp"
+  },
+  {
+   "id": "cj-1503241912877330432",
+   "title": "Cowhide All Match Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-1503241912877330432.webp"
+  },
+  {
+   "id": "cj-1526812694324719616",
+   "title": "Travel Top Layer Cowhide Large Capacity Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-1526812694324719616.webp"
+  },
+  {
+   "id": "cj-2409200711081620900",
+   "title": "Leather Handbag",
+   "reason": "cheap-looking bag (shoulder-bags)",
+   "cutout": "/cutouts/cj-2409200711081620900.webp"
+  },
+  {
+   "id": "cj-1790033307644727296",
+   "title": "Skinny Denim Trousers",
+   "reason": "men casual: bottoms",
+   "cutout": "/cutouts/cj-1790033307644727296.float.webp"
+  },
+  {
+   "id": "cj-1792106197177344000",
+   "title": "Loose Straight Trousers",
+   "reason": "men casual: bottoms",
+   "cutout": "/cutouts/cj-1792106197177344000.float.webp"
+  },
+  {
+   "id": "cj-1793214959757824000",
+   "title": "Functional Casual Trousers",
+   "reason": "men casual: bottoms",
+   "cutout": "/cutouts/cj-1793214959757824000.float.webp"
+  },
+  {
+   "id": "cj-1790027967037444096",
+   "title": "Denim Loose Straight Trousers",
+   "reason": "men casual: bottoms",
+   "cutout": "/cutouts/cj-1790027967037444096.float.webp"
+  },
+  {
+   "id": "cj-2406221410211608400",
+   "title": "American Retro Design Casual Trousers",
+   "reason": "men casual: bottoms",
+   "cutout": "/cutouts/cj-2406221410211608400.float.webp"
+  },
+  {
+   "id": "cj-1792124359704846336",
+   "title": "Loose Casual Trousers",
+   "reason": "men casual: bottoms",
+   "cutout": "/cutouts/cj-1792124359704846336.float.webp"
+  },
+  {
+   "id": "cj-1781588776620396544",
+   "title": "Personalized Printing Straight-Leg Trousers",
+   "reason": "men casual: bottoms",
+   "cutout": "/cutouts/cj-1781588776620396544.float.webp"
+  },
+  {
+   "id": "cj-1781235370257031168",
+   "title": "Distressed Skinny Denim Trousers",
+   "reason": "men casual: bottoms",
+   "cutout": "/cutouts/cj-1781235370257031168.float.webp"
+  },
+  {
+   "id": "cj-1701044189493993472",
+   "title": "Straight Trousers",
+   "reason": "men casual: bottoms",
+   "cutout": "/cutouts/cj-1701044189493993472.float.webp"
+  },
+  {
+   "id": "cj-244F7E67-A296-4E56-86E7-12260BC42108",
+   "title": "Short Sleeve Shirt",
+   "reason": "men casual: t-shirts",
+   "cutout": "/cutouts/cj-244F7E67-A296-4E56-86E7-12260BC42108.webp"
+  },
+  {
+   "id": "cj-1676040959987032064",
+   "title": "Summer Half-Zip Short-Sleeved Polo",
+   "reason": "men casual: t-shirts",
+   "cutout": "/cutouts/cj-1676040959987032064.float.webp"
+  },
+  {
+   "id": "cj-2503120548431626900",
+   "title": "Short-Sleeved T-Shirt Lapel Casual Polo",
+   "reason": "men casual: t-shirts",
+   "cutout": "/cutouts/cj-2503120548431626900.float.webp"
+  },
+  {
+   "id": "cj-2503260514591600900",
+   "title": "Summer Seamless Adhesive Ice Silk Polo",
+   "reason": "men casual: t-shirts",
+   "cutout": "/cutouts/cj-2503260514591600900.float.webp"
+  },
+  {
+   "id": "cj-2609030527371610100",
+   "title": "Short-Sleeve Polo",
+   "reason": "men casual: t-shirts",
+   "cutout": "/cutouts/cj-2609030527371610100.webp"
+  },
+  {
+   "id": "cj-2407060615021626400",
+   "title": "Business Casual Polo",
+   "reason": "men casual: t-shirts",
+   "cutout": "/cutouts/cj-2407060615021626400.float.webp"
+  },
+  {
+   "id": "cj-2611020813381634000",
+   "title": "Casual Polo Collar Coat",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2611020813381634000.float.webp"
+  },
+  {
+   "id": "cj-1477150742207926272",
+   "title": "Casual Plus Velvet Cotton Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1477150742207926272.float.webp"
+  },
+  {
+   "id": "cj-1702691564591521792",
+   "title": "Vintage Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1702691564591521792.float.webp"
+  },
+  {
+   "id": "cj-2501060350491626600",
+   "title": "Corduroy Suit Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2501060350491626600.float.webp"
+  },
+  {
+   "id": "cj-2114570229971140609",
+   "title": "Autumn and Winter Leather Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2114570229971140609.float.webp"
+  },
+  {
+   "id": "cj-2608240847081609600",
+   "title": "Autumn Zipper Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2608240847081609600.float.webp"
+  },
+  {
+   "id": "cj-1619222005587390464",
+   "title": "Head Layer Sheepskin Material Hat",
+   "reason": "men casual: hats-and-caps",
+   "cutout": "/cutouts/cj-1619222005587390464.webp"
+  },
+  {
+   "id": "cj-2607220127011635600",
+   "title": "Wool Felt Hat Top",
+   "reason": "men casual: hats-and-caps",
+   "cutout": "/cutouts/cj-2607220127011635600.webp"
+  },
+  {
+   "id": "cj-2503191106361622500",
+   "title": "Ear Protection Dome Winter Thickened Leather Hat",
+   "reason": "men casual: hats-and-caps",
+   "cutout": "/cutouts/cj-2503191106361622500.webp"
+  },
+  {
+   "id": "cj-2605310032511603500",
+   "title": "Autumnwinter Shanghai Beach Pure Wool Fedora",
+   "reason": "men casual: hats-and-caps",
+   "cutout": "/cutouts/cj-2605310032511603500.webp"
+  },
+  {
+   "id": "cj-2507180844571614300",
+   "title": "Retro Genuine Leather Portable Travel Bag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-2507180844571614300.webp"
+  },
+  {
+   "id": "cj-31DE1E00-F62E-4401-9DA8-2301D611194E",
+   "title": "First Layer Cowhide Retro Large-Capacity Travel Bag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-31DE1E00-F62E-4401-9DA8-2301D611194E.webp"
+  },
+  {
+   "id": "cj-2994774C-D5DA-42A0-B07F-E1FAEE6E19B5",
+   "title": "Genuine Leather Business Luggage and Travel Bag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-2994774C-D5DA-42A0-B07F-E1FAEE6E19B5.webp"
+  },
+  {
+   "id": "cj-0748CC0A-6319-4E09-BD65-316EE80DE30C",
+   "title": "Retro Crazy Horse Leather Travel Bag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-0748CC0A-6319-4E09-BD65-316EE80DE30C.webp"
+  },
+  {
+   "id": "cj-2410190651111625100",
+   "title": "Lightweight Password Travel Trolley Small Boarding Bag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-2410190651111625100.webp"
+  },
+  {
+   "id": "cj-1629003425251864576",
+   "title": "Chaomen'S Fitness Bag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-1629003425251864576.webp"
+  },
+  {
+   "id": "cj-355278DF-AC03-4508-A4B4-E4DCD4434CFD",
+   "title": "Large Capacity Travel Bag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-355278DF-AC03-4508-A4B4-E4DCD4434CFD.webp"
+  },
+  {
+   "id": "cj-9B9157CA-FD53-4955-8724-49A4E003379F",
+   "title": "Portable Large Capacity Duffel",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-9B9157CA-FD53-4955-8724-49A4E003379F.webp"
+  },
+  {
+   "id": "cj-1416617480469745664",
+   "title": "Retro Travel Portable Large-Capacity Business Trip Duffel",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-1416617480469745664.webp"
+  },
+  {
+   "id": "cj-2607100240411617500",
+   "title": "Travel Quilted Duffel",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-2607100240411617500.webp"
+  },
+  {
+   "id": "cj-1384416593966141440",
+   "title": "Cloth Outdoor Travel Backpack",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-1384416593966141440.webp"
+  },
+  {
+   "id": "cj-2AACC3D1-C176-49DB-9A7C-3C851640368C",
+   "title": "Fitness Leisure Travel Bag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-2AACC3D1-C176-49DB-9A7C-3C851640368C.webp"
+  },
+  {
+   "id": "cj-E2E51E26-5A45-4312-81E2-D99F95513784",
+   "title": "Travel Bag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-E2E51E26-5A45-4312-81E2-D99F95513784.webp"
+  },
+  {
+   "id": "cj-1782587093596774400",
+   "title": "Portable Clothing Canvas Duffel",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-1782587093596774400.webp"
+  },
+  {
+   "id": "cj-BBA307AE-433A-44F1-BE04-3F769F5468D8",
+   "title": "Canvas Travel Bag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-BBA307AE-433A-44F1-BE04-3F769F5468D8.webp"
+  },
+  {
+   "id": "cj-054890E3-BB20-404E-97A8-CF6C1D38101F",
+   "title": "Business Travel Bag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-054890E3-BB20-404E-97A8-CF6C1D38101F.webp"
+  },
+  {
+   "id": "cj-F69DE8E5-3C14-413A-A1E1-10EB4E37EC36",
+   "title": "Travel Garment Bag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-F69DE8E5-3C14-413A-A1E1-10EB4E37EC36.webp"
+  },
+  {
+   "id": "cj-1405048494791725056",
+   "title": "Amalek Weekender Duffle Bag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-1405048494791725056.webp"
+  },
+  {
+   "id": "cj-1373821026848346112",
+   "title": "Leather Travel Bag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-1373821026848346112.webp"
+  },
+  {
+   "id": "cj-1365103678394077184",
+   "title": "Top Layer Cowhide One-Shoulder Messenger Duffel",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-1365103678394077184.webp"
+  },
+  {
+   "id": "cj-464D88E5-2423-4E6F-A289-F57B07E7457C",
+   "title": "Crazy Horse Leather Retro Duffel",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-464D88E5-2423-4E6F-A289-F57B07E7457C.webp"
+  },
+  {
+   "id": "cj-1422514390460141568",
+   "title": "Cowhide Travel Bag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-1422514390460141568.webp"
+  },
+  {
+   "id": "cj-1526814044307599360",
+   "title": "Leather Hand Travel One Shoulder Crossbody Duffel",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-1526814044307599360.webp"
+  },
+  {
+   "id": "cj-2512120932501633400",
+   "title": "Genuine Leather Handbag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-2512120932501633400.webp"
+  },
+  {
+   "id": "cj-1394121164607066112",
+   "title": "Genuine Leather Chest Bag",
+   "reason": "men casual: waist-bags",
+   "cutout": "/cutouts/cj-1394121164607066112.webp"
+  },
+  {
+   "id": "cj-1360774436810264576",
+   "title": "Large-Capacity Business Casual Multifunctional Chest Bag",
+   "reason": "men casual: waist-bags",
+   "cutout": "/cutouts/cj-1360774436810264576.webp"
+  },
+  {
+   "id": "cj-CE0F8A52-73F3-469C-8287-B52554A25C4C",
+   "title": "Chest Bag",
+   "reason": "men casual: waist-bags",
+   "cutout": "/cutouts/cj-CE0F8A52-73F3-469C-8287-B52554A25C4C.webp"
+  },
+  {
+   "id": "cj-1420640790060863488",
+   "title": "Leather Goods Crazy Horse Leather Chest Bag",
+   "reason": "men casual: waist-bags",
+   "cutout": "/cutouts/cj-1420640790060863488.webp"
+  },
+  {
+   "id": "cj-2079015848949428226",
+   "title": "Anti-Theft Password Lock Chest Bag",
+   "reason": "men casual: waist-bags",
+   "cutout": "/cutouts/cj-2079015848949428226.webp"
+  },
+  {
+   "id": "cj-2086690946491002882",
+   "title": "Frosted Leather Chest Bag",
+   "reason": "men casual: waist-bags",
+   "cutout": "/cutouts/cj-2086690946491002882.webp"
+  },
+  {
+   "id": "cj-A95F36FA-30CA-455E-917A-8496270697F5",
+   "title": "Sheepskin Waist Bag",
+   "reason": "men casual: waist-bags",
+   "cutout": "/cutouts/cj-A95F36FA-30CA-455E-917A-8496270697F5.webp"
+  },
+  {
+   "id": "cj-2510211317451630400",
+   "title": "Horse Leather Outdoor Retro Leisure Crossbody Bag",
+   "reason": "men casual: crossbody-bags",
+   "cutout": "/cutouts/cj-2510211317451630400.webp"
+  },
+  {
+   "id": "cj-1698934988919549952",
+   "title": "Vintage Leather Chest Crazy Horse Leather Crossbody",
+   "reason": "men casual: crossbody-bags",
+   "cutout": "/cutouts/cj-1698934988919549952.webp"
+  },
+  {
+   "id": "cj-2511080757041619600",
+   "title": "Vintage Cowhide Crossbody Bag",
+   "reason": "men casual: crossbody-bags",
+   "cutout": "/cutouts/cj-2511080757041619600.webp"
+  },
+  {
+   "id": "cj-2510211207091658700",
+   "title": "First Layer Cowhide Crossbody",
+   "reason": "men casual: crossbody-bags",
+   "cutout": "/cutouts/cj-2510211207091658700.webp"
+  },
+  {
+   "id": "cj-2606160530221623500",
+   "title": "Leather Large-Capacity Crossbody Bag",
+   "reason": "men casual: crossbody-bags",
+   "cutout": "/cutouts/cj-2606160530221623500.webp"
+  },
+  {
+   "id": "cj-2603290336181627600",
+   "title": "Leather Crossbody Bag",
+   "reason": "men casual: crossbody-bags",
+   "cutout": "/cutouts/cj-2603290336181627600.webp"
+  },
+  {
+   "id": "cj-2607120811531610500",
+   "title": "Leather Casual Shoulder Crossbody Bag",
+   "reason": "men casual: crossbody-bags",
+   "cutout": "/cutouts/cj-2607120811531610500.webp"
+  },
+  {
+   "id": "cj-74D49F02-5169-4AB3-A5DD-EA498A71B19F",
+   "title": "Leather Cowhide Vertical Business Crossbody Bag",
+   "reason": "men casual: crossbody-bags",
+   "cutout": "/cutouts/cj-74D49F02-5169-4AB3-A5DD-EA498A71B19F.webp"
+  },
+  {
+   "id": "cj-2603260334551621200",
+   "title": "Genuine Leather Crossbody",
+   "reason": "men casual: crossbody-bags",
+   "cutout": "/cutouts/cj-2603260334551621200.webp"
+  },
+  {
+   "id": "cj-CEF0C2EC-D646-4471-BF9A-91CBAC47AA67",
+   "title": "Retro Crazy Horse Leather Crossbody",
+   "reason": "men casual: crossbody-bags",
+   "cutout": "/cutouts/cj-CEF0C2EC-D646-4471-BF9A-91CBAC47AA67.webp"
+  },
+  {
+   "id": "cj-5EC99E78-5FD6-41D0-9DD7-5990554D0C2C",
+   "title": "One Shoulder Crossbody",
+   "reason": "men casual: crossbody-bags",
+   "cutout": "/cutouts/cj-5EC99E78-5FD6-41D0-9DD7-5990554D0C2C.webp"
+  },
+  {
+   "id": "cj-2605100253461610100",
+   "title": "Casual Leather Crossbody Bag",
+   "reason": "men casual: crossbody-bags",
+   "cutout": "/cutouts/cj-2605100253461610100.webp"
+  },
+  {
+   "id": "cj-2509181205021609900",
+   "title": "Casual Cowhide Crossbody",
+   "reason": "men casual: crossbody-bags",
+   "cutout": "/cutouts/cj-2509181205021609900.webp"
+  },
+  {
+   "id": "cj-2604141152381612500",
+   "title": "Crazy Horse Leather Crossbody Bag",
+   "reason": "men casual: crossbody-bags",
+   "cutout": "/cutouts/cj-2604141152381612500.webp"
+  },
+  {
+   "id": "cj-7D566DBB-A743-4ABE-A9C8-F42D5131FB1A",
+   "title": "Retro Leather Wallet",
+   "reason": "men casual: man-wallets",
+   "cutout": "/cutouts/cj-7D566DBB-A743-4ABE-A9C8-F42D5131FB1A.webp"
+  },
+  {
+   "id": "cj-1373799751660736512",
+   "title": "Short Retro Wallet",
+   "reason": "men casual: man-wallets",
+   "cutout": "/cutouts/cj-1373799751660736512.webp"
+  },
+  {
+   "id": "cj-5CE9F62F-E351-445A-A4D7-498D720D4E99",
+   "title": "Leather First Layer Leather Wallet",
+   "reason": "men casual: man-wallets",
+   "cutout": "/cutouts/cj-5CE9F62F-E351-445A-A4D7-498D720D4E99.webp"
+  },
+  {
+   "id": "cj-E9554CD4-0490-4C1E-BFB0-1EFB9B5D9B97",
+   "title": "Short Leather Wallet",
+   "reason": "men casual: man-wallets",
+   "cutout": "/cutouts/cj-E9554CD4-0490-4C1E-BFB0-1EFB9B5D9B97.webp"
+  },
+  {
+   "id": "cj-208D378D-C89F-46C0-B847-85879E85FD25",
+   "title": "Antimagnetic Leather Wallet",
+   "reason": "men casual: man-wallets",
+   "cutout": "/cutouts/cj-208D378D-C89F-46C0-B847-85879E85FD25.webp"
+  },
+  {
+   "id": "cj-A613AA0E-C2A6-47C0-B682-E8FB20A65F49",
+   "title": "Leather Wallet",
+   "reason": "men casual: man-wallets",
+   "cutout": "/cutouts/cj-A613AA0E-C2A6-47C0-B682-E8FB20A65F49.webp"
+  },
+  {
+   "id": "cj-1373845582564691968",
+   "title": "RFID Wallet",
+   "reason": "men casual: man-wallets",
+   "cutout": "/cutouts/cj-1373845582564691968.webp"
+  },
+  {
+   "id": "cj-1526400864154562560",
+   "title": "Leather Wallet",
+   "reason": "men casual: man-wallets",
+   "cutout": "/cutouts/cj-1526400864154562560.webp"
+  },
+  {
+   "id": "cj-1490925356297883648",
+   "title": "Leather Shield Anti Theft Wallet",
+   "reason": "men casual: man-wallets",
+   "cutout": "/cutouts/cj-1490925356297883648.webp"
+  },
+  {
+   "id": "cj-620806EC-B913-434B-A60D-BB8305A07377",
+   "title": "Short Wallet",
+   "reason": "men casual: man-wallets",
+   "cutout": "/cutouts/cj-620806EC-B913-434B-A60D-BB8305A07377.webp"
+  },
+  {
+   "id": "cj-1392027547117686784",
+   "title": "Luxury Horse Leather Wallet",
+   "reason": "men casual: man-wallets",
+   "cutout": "/cutouts/cj-1392027547117686784.webp"
+  },
+  {
+   "id": "cj-2610090622251600800",
+   "title": "Genuine Leather Embossed Long Wallet",
+   "reason": "men casual: man-wallets",
+   "cutout": "/cutouts/cj-2610090622251600800.webp"
+  },
+  {
+   "id": "cj-2602261141591608200",
+   "title": "German-Trained Genuine Leather Breathable Sneakers",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-2602261141591608200.webp"
+  },
+  {
+   "id": "cj-1676396671946727424",
+   "title": "Outdoor All-Matching Leather Sneakers",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-1676396671946727424.webp"
+  },
+  {
+   "id": "cj-2607311011491620800",
+   "title": "All-Leather Thick-Soled White Sneakers",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-2607311011491620800.webp"
+  },
+  {
+   "id": "cj-2410210637581602800",
+   "title": "Leather Sneakers",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-2410210637581602800.webp"
+  },
+  {
+   "id": "cj-2510300610131637000",
+   "title": "Casual Soft Leather Soft Bottom Sneakers",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-2510300610131637000.webp"
+  },
+  {
+   "id": "cj-1376013216802541568",
+   "title": "Casual Leather Shoes",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-1376013216802541568.webp"
+  },
+  {
+   "id": "cj-2607250754261626800",
+   "title": "Casual Leather Shoes",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-2607250754261626800.webp"
+  },
+  {
+   "id": "cj-1571391711463616512",
+   "title": "Low Top Sneakers",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-1571391711463616512.webp"
+  },
+  {
+   "id": "cj-2504090212451615800",
+   "title": "Leather One Pedal Lazy Casual Sneakers",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-2504090212451615800.webp"
+  },
+  {
+   "id": "cj-2610180119291619900",
+   "title": "Hollow-Carved Leather Sneakers",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-2610180119291619900.webp"
+  },
+  {
+   "id": "cj-2607120610571630000",
+   "title": "Casual Leather Sneakers",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-2607120610571630000.webp"
+  },
+  {
+   "id": "cj-6C34EF9A-CF41-47F0-9849-9C7931E7F56C",
+   "title": "Genuine Leather Sneakers",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-6C34EF9A-CF41-47F0-9849-9C7931E7F56C.webp"
+  },
+  {
+   "id": "cj-1782666229287755776",
+   "title": "Business Casual Woven Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1782666229287755776.webp"
+  },
+  {
+   "id": "cj-2605290706591638500",
+   "title": "Business-Casual Leather Slip-On Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2605290706591638500.webp"
+  },
+  {
+   "id": "cj-2512201026011639800",
+   "title": "Mapi Neri Soft Crinkled Washed Leather Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2512201026011639800.webp"
+  },
+  {
+   "id": "cj-28C22740-C252-4993-8FED-2FE2C7381C33",
+   "title": "British Leather Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-28C22740-C252-4993-8FED-2FE2C7381C33.webp"
+  },
+  {
+   "id": "cj-1379323171689336832",
+   "title": "Leather Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1379323171689336832.webp"
+  },
+  {
+   "id": "cj-1419830226355097600",
+   "title": "Pointed Martin Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1419830226355097600.webp"
+  },
+  {
+   "id": "cj-2510151010401600200",
+   "title": "Genuine Leather Martin Vintage Leather Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-2510151010401600200.webp"
+  },
+  {
+   "id": "cj-97FBFE13-1AF6-4CF9-A497-A5877C4627CB",
+   "title": "Leather Martin Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-97FBFE13-1AF6-4CF9-A497-A5877C4627CB.webp"
+  },
+  {
+   "id": "cj-1424935786662465536",
+   "title": "Zipper Leather Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1424935786662465536.webp"
+  },
+  {
+   "id": "cj-425262B4-956C-4E4C-A0F4-19B050E74E76",
+   "title": "Martin Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-425262B4-956C-4E4C-A0F4-19B050E74E76.webp"
+  },
+  {
+   "id": "cj-1366690387258904576",
+   "title": "British Set",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1366690387258904576.webp"
+  },
+  {
+   "id": "cj-8FA095AE-88A5-4ADA-A67E-F30E6A355238",
+   "title": "Leather Martin Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-8FA095AE-88A5-4ADA-A67E-F30E6A355238.webp"
+  },
+  {
+   "id": "cj-4860026B-D6D6-4172-AC2A-C7A23820C41F",
+   "title": "Autumn Leather Martin Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-4860026B-D6D6-4172-AC2A-C7A23820C41F.webp"
+  },
+  {
+   "id": "cj-2501030135581603400",
+   "title": "Martin Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-2501030135581603400.webp"
+  },
+  {
+   "id": "cj-11247310-B6DB-4C94-BA50-47F6FB557B48",
+   "title": "Korean Casual Tooling Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-11247310-B6DB-4C94-BA50-47F6FB557B48.webp"
+  },
+  {
+   "id": "cj-1FCE1728-0DC2-4AE1-8627-70A3DCFB2017",
+   "title": "Leather Martin Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1FCE1728-0DC2-4AE1-8627-70A3DCFB2017.webp"
+  },
+  {
+   "id": "cj-04D7E553-FCA6-42AB-AD15-93940B0D774C",
+   "title": "Leather Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-04D7E553-FCA6-42AB-AD15-93940B0D774C.webp"
+  },
+  {
+   "id": "cj-1415267221663518720",
+   "title": "Fall Peas Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1415267221663518720.webp"
+  },
+  {
+   "id": "cj-A5B76818-447F-41FA-85DA-40687CFB141C",
+   "title": "Plus Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-A5B76818-447F-41FA-85DA-40687CFB141C.webp"
+  },
+  {
+   "id": "cj-1356084424822886400",
+   "title": "Tassel Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1356084424822886400.webp"
+  },
+  {
+   "id": "cj-1445559203799371776",
+   "title": "Leather Lazy Breathable Casual Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1445559203799371776.webp"
+  },
+  {
+   "id": "cj-2090621078260977666",
+   "title": "Autumn Retro Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2090621078260977666.webp"
+  },
+  {
+   "id": "cj-2602010422171628100",
+   "title": "British-Style Thick-Soled Height-Increasing Leather Dress Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2602010422171628100.webp"
+  },
+  {
+   "id": "cj-2608050800551611000",
+   "title": "Full-Grain Leather Business-Casual Slip-On Dress Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2608050800551611000.webp"
+  },
+  {
+   "id": "cj-2502060811441619200",
+   "title": "Plus Size British Business Dress Leather Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2502060811441619200.webp"
+  },
+  {
+   "id": "cj-1420927396302950400",
+   "title": "European Leather Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1420927396302950400.webp"
+  },
+  {
+   "id": "cj-2610090644361609400",
+   "title": "Old-Money-Style Gentlemans Leather Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2610090644361609400.webp"
+  },
+  {
+   "id": "cj-2608030340531610800",
+   "title": "Business Formal Leather Casual Slip-On Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2608030340531610800.webp"
+  },
+  {
+   "id": "cj-2607260646281604100",
+   "title": "Soft Leather Slip-On Casual Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2607260646281604100.webp"
+  },
+  {
+   "id": "cj-2605200746091605200",
+   "title": "Leather Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2605200746091605200.webp"
+  },
+  {
+   "id": "cj-1569161978961211392",
+   "title": "Genuine Leather Lazy Two-Wear Flat Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1569161978961211392.webp"
+  },
+  {
+   "id": "cj-2606081014041613700",
+   "title": "Slip-On Leather Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2606081014041613700.webp"
+  },
+  {
+   "id": "cj-45EEE1D1-ADB0-435C-B71E-C48D9AD9E7A0",
+   "title": "Atmosphere and Delicate Leather Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-45EEE1D1-ADB0-435C-B71E-C48D9AD9E7A0.webp"
+  },
+  {
+   "id": "cj-2509030607061623000",
+   "title": "Leather GOOD YEAR Tassel Summer Breathable Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2509030607061623000.webp"
+  },
+  {
+   "id": "cj-2504291229031608400",
+   "title": "Plus Size Business Leather Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2504291229031608400.webp"
+  },
+  {
+   "id": "cj-1444235545843732480",
+   "title": "Color Neutral Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1444235545843732480.webp"
+  },
+  {
+   "id": "cj-1427828566720122880",
+   "title": "British Casual Leather Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1427828566720122880.webp"
+  },
+  {
+   "id": "cj-1385897866681257984",
+   "title": "British Brock Business Dress Casual Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1385897866681257984.webp"
+  },
+  {
+   "id": "cj-1435218390221459456",
+   "title": "Autumn Leather Business Casual Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1435218390221459456.webp"
+  },
+  {
+   "id": "cj-C64631F5-A848-4B0F-8B3B-C607EB6EB291",
+   "title": "Leather Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-C64631F5-A848-4B0F-8B3B-C607EB6EB291.webp"
+  },
+  {
+   "id": "cj-1370216892643545088",
+   "title": "Brock Carved Business British Style Shoes",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1370216892643545088.webp"
+  },
+  {
+   "id": "cj-2511200159431601400",
+   "title": "Genuine Soft Leather Casual Leather Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2511200159431601400.webp"
+  },
+  {
+   "id": "cj-2406120826411602800",
+   "title": "Retro Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2406120826411602800.webp"
+  },
+  {
+   "id": "cj-2407170139311603200",
+   "title": "Comfortable Winter Leather Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-2407170139311603200.webp"
+  },
+  {
+   "id": "cj-1751241768353402880",
+   "title": "Genuine Leather Martin Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1751241768353402880.webp"
+  },
+  {
+   "id": "cj-1471316910527352832",
+   "title": "British Winter Elegant PU Leather Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1471316910527352832.webp"
+  },
+  {
+   "id": "cj-1746394419370135552",
+   "title": "Velvet Patent Leather Korean Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1746394419370135552.webp"
+  },
+  {
+   "id": "cj-1572105057712222208",
+   "title": "Waterproof Leather Shoes",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1572105057712222208.webp"
+  },
+  {
+   "id": "cj-1397118637952864256",
+   "title": "Winter High-Top Business Leather Shoes",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1397118637952864256.webp"
+  },
+  {
+   "id": "cj-1621397052573888512",
+   "title": "Boots Brogue",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1621397052573888512.webp"
+  },
+  {
+   "id": "cj-1752523922194571264",
+   "title": "Leisure Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1752523922194571264.webp"
+  },
+  {
+   "id": "cj-1379313067065741312",
+   "title": "Winter Warm Leather Boot",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1379313067065741312.webp"
+  },
+  {
+   "id": "cj-1415241707993305088",
+   "title": "Casual Oxford",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1415241707993305088.webp"
+  },
+  {
+   "id": "cj-1442734232802824192",
+   "title": "Single Leather Thin Baseball Cap",
+   "reason": "men casual: hats-and-caps",
+   "cutout": "/cutouts/cj-1442734232802824192.webp"
+  },
+  {
+   "id": "cj-2505300139431622600",
+   "title": "Low Top",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-2505300139431622600.webp"
+  },
+  {
+   "id": "cj-2501210303031601700",
+   "title": "Skate Shoes",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-2501210303031601700.webp"
+  },
+  {
+   "id": "cj-2504010639461609200",
+   "title": "Canvas Shoes",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-2504010639461609200.webp"
+  },
+  {
+   "id": "cj-77CC4B2A-2184-43D8-93A1-8F89194F0C12",
+   "title": "High-Top Canvas Shoes",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-77CC4B2A-2184-43D8-93A1-8F89194F0C12.webp"
+  },
+  {
+   "id": "cj-2078014577187250177",
+   "title": "Summer Low-Top Canvas Shoes",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-2078014577187250177.webp"
+  },
+  {
+   "id": "cj-1812494419632214016",
+   "title": "Canvas Flats",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-1812494419632214016.webp"
+  },
+  {
+   "id": "cj-2406210536311606600",
+   "title": "Business Casual Leather Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2406210536311606600.webp"
+  },
+  {
+   "id": "cj-1812488011746529280",
+   "title": "Casual Slip-On Mesh Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1812488011746529280.webp"
+  },
+  {
+   "id": "cj-2609020721561612900",
+   "title": "Korean-Style Driving Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2609020721561612900.webp"
+  },
+  {
+   "id": "cj-2412240959451627200",
+   "title": "Low Heel",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2412240959451627200.webp"
+  },
+  {
+   "id": "cj-2608240858391602400",
+   "title": "Springautumn Hollowed-Out Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2608240858391602400.webp"
+  },
+  {
+   "id": "cj-1381496188104216576",
+   "title": "Casual Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1381496188104216576.webp"
+  },
+  {
+   "id": "cj-2408020755561609000",
+   "title": "Platform Height Increasing Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2408020755561609000.webp"
+  },
+  {
+   "id": "cj-2603191223121607200",
+   "title": "Vintage Old Coin-Style Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2603191223121607200.webp"
+  },
+  {
+   "id": "cj-1528890515910045696",
+   "title": "Plus Size Driving Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1528890515910045696.webp"
+  },
+  {
+   "id": "cj-2407060201481616700",
+   "title": "Multi-Color Cowhide Casual Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2407060201481616700.webp"
+  },
+  {
+   "id": "cj-2510070639291648500",
+   "title": "Summer Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2510070639291648500.webp"
+  },
+  {
+   "id": "cj-2503210220061612600",
+   "title": "British Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2503210220061612600.webp"
+  },
+  {
+   "id": "cj-1410122080086790144",
+   "title": "Casual Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1410122080086790144.webp"
+  },
+  {
+   "id": "cj-1781603425575247872",
+   "title": "Gommino Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1781603425575247872.webp"
+  },
+  {
+   "id": "cj-6B51FA35-A0DD-4643-AF4D-A4C1E5A3C065",
+   "title": "Casual Suede Leather Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-6B51FA35-A0DD-4643-AF4D-A4C1E5A3C065.webp"
+  },
+  {
+   "id": "cj-1774712107372646400",
+   "title": "Summer Casual Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1774712107372646400.webp"
+  },
+  {
+   "id": "cj-2508190814061609500",
+   "title": "British Style Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2508190814061609500.webp"
+  },
+  {
+   "id": "cj-1798949987708178432",
+   "title": "Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1798949987708178432.webp"
+  },
+  {
+   "id": "cj-1608637512015564800",
+   "title": "Canvas Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1608637512015564800.webp"
+  },
+  {
+   "id": "cj-1723991133535084544",
+   "title": "Breathable British Style Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1723991133535084544.webp"
+  },
+  {
+   "id": "cj-1644309112114647040",
+   "title": "Oversized British Loafers",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1644309112114647040.webp"
+  },
+  {
+   "id": "cj-5C471EE5-3220-4EEF-9FA9-C0B43D4118A0",
+   "title": "Denim Jacket",
+   "reason": "men casual: womens-denim-jackets",
+   "cutout": "/cutouts/cj-5C471EE5-3220-4EEF-9FA9-C0B43D4118A0.float.webp"
+  },
+  {
+   "id": "cj-2EE87186-E17E-41BF-917B-F82E20161B8A",
+   "title": "Denim Jacket",
+   "reason": "men casual: womens-denim-jackets",
+   "cutout": "/cutouts/cj-2EE87186-E17E-41BF-917B-F82E20161B8A.float.webp"
+  },
+  {
+   "id": "cj-1396330970742919168",
+   "title": "Denim Jacket",
+   "reason": "men casual: womens-denim-jackets",
+   "cutout": "/cutouts/cj-1396330970742919168.float.webp"
+  },
+  {
+   "id": "cj-95B4C73C-2725-47CA-B0E3-594104A51FCD",
+   "title": "Denim Jacket",
+   "reason": "men casual: womens-denim-jackets",
+   "cutout": "/cutouts/cj-95B4C73C-2725-47CA-B0E3-594104A51FCD.float.webp"
+  },
+  {
+   "id": "cj-F9359A19-4F5B-41CD-B9E0-CE711FC6A498",
+   "title": "Denim Jacket",
+   "reason": "men casual: womens-denim-jackets",
+   "cutout": "/cutouts/cj-F9359A19-4F5B-41CD-B9E0-CE711FC6A498.float.webp"
+  },
+  {
+   "id": "cj-1594885810350993408",
+   "title": "Baseball Jacket",
+   "reason": "men casual: womens-jackets",
+   "cutout": "/cutouts/cj-1594885810350993408.float.webp"
+  },
+  {
+   "id": "cj-0C7A33C6-BC2B-4347-B6C5-E1E534029643",
+   "title": "Embroidered Baseball Jacket",
+   "reason": "men casual: womens-jackets",
+   "cutout": "/cutouts/cj-0C7A33C6-BC2B-4347-B6C5-E1E534029643.float.webp"
+  },
+  {
+   "id": "cj-1909884810827509762",
+   "title": "Stand-Up Collar Leather Jacket",
+   "reason": "men casual: womens-jackets",
+   "cutout": "/cutouts/cj-1909884810827509762.float.webp"
+  },
+  {
+   "id": "cj-2510150639251636000",
+   "title": "Lapel Casual Jacket",
+   "reason": "men casual: womens-jackets",
+   "cutout": "/cutouts/cj-2510150639251636000.float.webp"
+  },
+  {
+   "id": "cj-2504131124231600300",
+   "title": "Loose Suede Fabric Jacket",
+   "reason": "men casual: womens-jackets",
+   "cutout": "/cutouts/cj-2504131124231600300.webp"
+  },
+  {
+   "id": "cj-C31FF594-91F4-43C4-B7DD-E1DE057C9A1F",
+   "title": "Business Casual Jacket",
+   "reason": "men casual: womens-jackets",
+   "cutout": "/cutouts/cj-C31FF594-91F4-43C4-B7DD-E1DE057C9A1F.float.webp"
+  },
+  {
+   "id": "cj-2506080737341624700",
+   "title": "Summer Foldable Outdoor Sun Hat",
+   "reason": "men casual: accessories",
+   "cutout": "/cutouts/cj-2506080737341624700.float.webp"
+  },
+  {
+   "id": "cj-1393038329750097920",
+   "title": "Pyramid Rivet Belt",
+   "reason": "men casual: accessories",
+   "cutout": "/cutouts/cj-1393038329750097920.model.webp"
+  },
+  {
+   "id": "cj-2406110755381611400",
+   "title": "Wool Scarf",
+   "reason": "men casual: accessories",
+   "cutout": "/cutouts/cj-2406110755381611400.float.webp"
+  },
+  {
+   "id": "cj-1716745750064934912",
+   "title": "Crazy Horse Leather Retro Embossing Long Wallet",
+   "reason": "men casual: man-wallets",
+   "cutout": "/cutouts/cj-1716745750064934912.webp"
+  },
+  {
+   "id": "cj-1629691482875637760",
+   "title": "Multifunctional Old Handmade Genuine Leather Wallet",
+   "reason": "men casual: man-wallets",
+   "cutout": "/cutouts/cj-1629691482875637760.webp"
+  },
+  {
+   "id": "cj-1504862872378290176",
+   "title": "Short Leather First Layer Leather Wallet",
+   "reason": "men casual: man-wallets",
+   "cutout": "/cutouts/cj-1504862872378290176.webp"
+  },
+  {
+   "id": "cj-CCFA09F7-6E32-41E0-8BC2-36CA53FB5416",
+   "title": "Genuine Leather Retro Zipper Wallet",
+   "reason": "men casual: man-wallets",
+   "cutout": "/cutouts/cj-CCFA09F7-6E32-41E0-8BC2-36CA53FB5416.webp"
+  },
+  {
+   "id": "cj-1633751276896923648",
+   "title": "Leather Short Wallet",
+   "reason": "men casual: man-wallets",
+   "cutout": "/cutouts/cj-1633751276896923648.webp"
+  },
+  {
+   "id": "cj-4F5CC0F9-07C4-488B-AE30-66E77CA22636",
+   "title": "Cover Shoulder Bag",
+   "reason": "men casual: crossbody-bags",
+   "cutout": "/cutouts/cj-4F5CC0F9-07C4-488B-AE30-66E77CA22636.webp"
+  },
+  {
+   "id": "cj-AE572217-F76F-4789-BF77-6DDEEF27E3D4",
+   "title": "Canvas Shoulder Bag",
+   "reason": "men casual: crossbody-bags",
+   "cutout": "/cutouts/cj-AE572217-F76F-4789-BF77-6DDEEF27E3D4.webp"
+  },
+  {
+   "id": "cj-2504061001411614200",
+   "title": "Swimming Large Capacity Canvas Luggage Travel Bag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-2504061001411614200.webp"
+  },
+  {
+   "id": "cj-B3115455-D6EE-4B37-8D68-B4E2363510A4",
+   "title": "Canvas Bag",
+   "reason": "men casual: luggage-and-travel-bags",
+   "cutout": "/cutouts/cj-B3115455-D6EE-4B37-8D68-B4E2363510A4.webp"
+  },
+  {
+   "id": "cj-1753234571535065088",
+   "title": "Computer Bag",
+   "reason": "men casual: mens-backpacks",
+   "cutout": "/cutouts/cj-1753234571535065088.webp"
+  },
+  {
+   "id": "cj-2508030753361608800",
+   "title": "Multi-Functional Boarding Backpack",
+   "reason": "men casual: mens-backpacks",
+   "cutout": "/cutouts/cj-2508030753361608800.webp"
+  },
+  {
+   "id": "cj-1751494277517025280",
+   "title": "Travel Backpack",
+   "reason": "men casual: mens-backpacks",
+   "cutout": "/cutouts/cj-1751494277517025280.webp"
+  },
+  {
+   "id": "cj-1775085270858215424",
+   "title": "Casual Business Backpack",
+   "reason": "men casual: mens-backpacks",
+   "cutout": "/cutouts/cj-1775085270858215424.webp"
+  },
+  {
+   "id": "cj-AD85C3F8-E2DA-4C4E-881D-FE779FE42D2D",
+   "title": "Foldable Large Capacity Business Backpack",
+   "reason": "men casual: mens-backpacks",
+   "cutout": "/cutouts/cj-AD85C3F8-E2DA-4C4E-881D-FE779FE42D2D.webp"
+  },
+  {
+   "id": "cj-2406120558161625400",
+   "title": "Large Capacity Business Travel Backpack",
+   "reason": "men casual: mens-backpacks",
+   "cutout": "/cutouts/cj-2406120558161625400.webp"
+  },
+  {
+   "id": "cj-1798184523771949056",
+   "title": "College Student Laptop Backpack",
+   "reason": "men casual: mens-backpacks",
+   "cutout": "/cutouts/cj-1798184523771949056.webp"
+  },
+  {
+   "id": "cj-1586550579257036800",
+   "title": "Waterproof Oxford",
+   "reason": "men casual: waist-bags",
+   "cutout": "/cutouts/cj-1586550579257036800.webp"
+  },
+  {
+   "id": "cj-1798186476203675648",
+   "title": "Waterproof Leisure Shoulder Chest Bag",
+   "reason": "men casual: waist-bags",
+   "cutout": "/cutouts/cj-1798186476203675648.webp"
+  },
+  {
+   "id": "cj-1712649814107754496",
+   "title": "Leather Sports Waist Bag",
+   "reason": "men casual: waist-bags",
+   "cutout": "/cutouts/cj-1712649814107754496.webp"
+  },
+  {
+   "id": "cj-1635838320024498176",
+   "title": "Vintage Do-Over Chelsea Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1635838320024498176.webp"
+  },
+  {
+   "id": "cj-2412160543061611300",
+   "title": "Size Retro Work Clothes Leather Martin Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-2412160543061611300.webp"
+  },
+  {
+   "id": "cj-7F11385C-4FFF-452E-8F95-AEB29494178C",
+   "title": "Martin Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-7F11385C-4FFF-452E-8F95-AEB29494178C.webp"
+  },
+  {
+   "id": "cj-2412150328461613400",
+   "title": "Pointed Toe Chelsea-Style Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-2412150328461613400.webp"
+  },
+  {
+   "id": "cj-2412140757471601200",
+   "title": "Crocodile Pattern Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-2412140757471601200.webp"
+  },
+  {
+   "id": "cj-2504220944511605800",
+   "title": "Autumn and Winter Fleece-Lined Pointed Ankle Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-2504220944511605800.webp"
+  },
+  {
+   "id": "cj-1643103041245155328",
+   "title": "Plus Size Retro Desert Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1643103041245155328.webp"
+  },
+  {
+   "id": "cj-F24D4B7D-A230-4363-8B1C-436097C63383",
+   "title": "Autumn British Style Martin Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-F24D4B7D-A230-4363-8B1C-436097C63383.webp"
+  },
+  {
+   "id": "cj-1371302328472309760",
+   "title": "Waterproof Leather Shoes",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1371302328472309760.webp"
+  },
+  {
+   "id": "cj-1425373035011117056",
+   "title": "Leather Autumn and Winter Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1425373035011117056.webp"
+  },
+  {
+   "id": "cj-1362697286156685312",
+   "title": "British Shoes",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1362697286156685312.webp"
+  },
+  {
+   "id": "cj-1560487329956114432",
+   "title": "Military Plus Size Workwear Boots",
+   "reason": "men casual: man-boots",
+   "cutout": "/cutouts/cj-1560487329956114432.webp"
+  },
+  {
+   "id": "cj-2406250739211601900",
+   "title": "Patchwork Breathable Casual Canvas Shoes",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-2406250739211601900.webp"
+  },
+  {
+   "id": "cj-1414053972758630400",
+   "title": "Leather Casual Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-1414053972758630400.webp"
+  },
+  {
+   "id": "cj-2507110818291602600",
+   "title": "Tassel Slip-On Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2507110818291602600.webp"
+  },
+  {
+   "id": "cj-2409300721311608400",
+   "title": "Loafers Shoes",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2409300721311608400.webp"
+  },
+  {
+   "id": "cj-736610CB-75F0-45C7-9225-A3F4860A9CA4",
+   "title": "Summer Breathable Sneakers",
+   "reason": "men casual: vulcanize-shoe",
+   "cutout": "/cutouts/cj-736610CB-75F0-45C7-9225-A3F4860A9CA4.webp"
+  },
+  {
+   "id": "cj-2412221429011625300",
+   "title": "Retro Calfskin Loafer",
+   "reason": "men casual: casual-shoes",
+   "cutout": "/cutouts/cj-2412221429011625300.webp"
+  },
+  {
+   "id": "cj-2411230845071602900",
+   "title": "Arab Robe",
+   "reason": "men casual: robes",
+   "cutout": "/cutouts/cj-2411230845071602900.float.webp"
+  },
+  {
+   "id": "cj-01E84366-F2EB-430E-8E63-0C950FC997AB",
+   "title": "Muslim Arab Middle East Robe",
+   "reason": "men casual: robes",
+   "cutout": "/cutouts/cj-01E84366-F2EB-430E-8E63-0C950FC997AB.webp"
+  },
+  {
+   "id": "cj-2502210757161619400",
+   "title": "Loose Hooded Robe",
+   "reason": "men casual: robes",
+   "cutout": "/cutouts/cj-2502210757161619400.float.webp"
+  },
+  {
+   "id": "cj-2412020256581606700",
+   "title": "Muslim Middle East Arab Robe",
+   "reason": "men casual: robes",
+   "cutout": "/cutouts/cj-2412020256581606700.float.webp"
+  },
+  {
+   "id": "cj-2508261117231620400",
+   "title": "Thick Night-Robe Flannel Long Hooded Lace Bathrobe",
+   "reason": "men casual: robes",
+   "cutout": "/cutouts/cj-2508261117231620400.webp"
+  },
+  {
+   "id": "cj-2501050454541628900",
+   "title": "Simple Colorblock Hood Patch Pocket Bathrobe",
+   "reason": "men casual: robes",
+   "cutout": "/cutouts/cj-2501050454541628900.webp"
+  },
+  {
+   "id": "cj-2501221325141610900",
+   "title": "Large Size Bathrobe",
+   "reason": "men casual: robes",
+   "cutout": "/cutouts/cj-2501221325141610900.float.webp"
+  },
+  {
+   "id": "cj-2506150537541610600",
+   "title": "Summer Silk Bathrobe",
+   "reason": "men casual: robes",
+   "cutout": "/cutouts/cj-2506150537541610600.webp"
+  },
+  {
+   "id": "cj-2097940458123878402",
+   "title": "Ice Silk Sports Shorts",
+   "reason": "men casual: mens-underwear-loungewear",
+   "cutout": "/cutouts/cj-2097940458123878402.float.webp"
+  },
+  {
+   "id": "cj-2501230624011604500",
+   "title": "Summer Thin Suede Casual Shorts",
+   "reason": "men casual: mens-underwear-loungewear",
+   "cutout": "/cutouts/cj-2501230624011604500.float.webp"
+  },
+  {
+   "id": "cj-2507170804581620300",
+   "title": "Straight Five-Point Pure Color All-Matching Workwear Shorts",
+   "reason": "men casual: mens-underwear-loungewear",
+   "cutout": "/cutouts/cj-2507170804581620300.float.webp"
+  },
+  {
+   "id": "cj-2408270920031611300",
+   "title": "American Handsome Corduroy Shorts",
+   "reason": "men casual: mens-underwear-loungewear",
+   "cutout": "/cutouts/cj-2408270920031611300.float.webp"
+  },
+  {
+   "id": "cj-2505250900531609500",
+   "title": "Simple Retro Knitted Polo",
+   "reason": "men casual: t-shirts",
+   "cutout": "/cutouts/cj-2505250900531609500.float.webp"
+  },
+  {
+   "id": "cj-2502100925531621600",
+   "title": "Fall Winter Short-Sleeved Polo",
+   "reason": "men casual: t-shirts",
+   "cutout": "/cutouts/cj-2502100925531621600.float.webp"
+  },
+  {
+   "id": "cj-2406280537531627200",
+   "title": "Casual Pure Color All-Matching Knitted T-Shirt",
+   "reason": "men casual: t-shirts",
+   "cutout": "/cutouts/cj-2406280537531627200.webp"
+  },
+  {
+   "id": "cj-2501150834271620600",
+   "title": "230g Cotton Short-Sleeved T-Shirt",
+   "reason": "men casual: t-shirts",
+   "cutout": "/cutouts/cj-2501150834271620600.float.webp"
+  },
+  {
+   "id": "cj-1747828416734310400",
+   "title": "Printed T-Shirt",
+   "reason": "men casual: t-shirts",
+   "cutout": "/cutouts/cj-1747828416734310400.webp"
+  },
+  {
+   "id": "cj-2505100647581628300",
+   "title": "Loose Japanese Style Retro T-Shirt",
+   "reason": "men casual: t-shirts",
+   "cutout": "/cutouts/cj-2505100647581628300.float.webp"
+  },
+  {
+   "id": "cj-1797547372982054912",
+   "title": "Punk Denim Short-Sleeved T-Shirt",
+   "reason": "men casual: t-shirts",
+   "cutout": "/cutouts/cj-1797547372982054912.float.webp"
+  },
+  {
+   "id": "cj-2406100805001604600",
+   "title": "Cotton Short-Sleeved T-Shirt",
+   "reason": "men casual: t-shirts",
+   "cutout": "/cutouts/cj-2406100805001604600.float.webp"
+  },
+  {
+   "id": "cj-2406150618521624300",
+   "title": "Rose Short-Sleeved T-Shirt",
+   "reason": "men casual: t-shirts",
+   "cutout": "/cutouts/cj-2406150618521624300.float.webp"
+  },
+  {
+   "id": "cj-1720627041281773568",
+   "title": "Long Sleeve T-Shirt",
+   "reason": "men casual: t-shirts",
+   "cutout": "/cutouts/cj-1720627041281773568.float.webp"
+  },
+  {
+   "id": "cj-2409181300221628600",
+   "title": "Loose Straight Cargo Pants",
+   "reason": "men casual: bottoms",
+   "cutout": "/cutouts/cj-2409181300221628600.float.webp"
+  },
+  {
+   "id": "cj-2406240830401626000",
+   "title": "Mud Dyed Denim Straight-Leg Pants",
+   "reason": "men casual: bottoms",
+   "cutout": "/cutouts/cj-2406240830401626000.float.webp"
+  },
+  {
+   "id": "cj-2504290329551610000",
+   "title": "Autumn and Winter Woolen Trench",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2504290329551610000.float.webp"
+  },
+  {
+   "id": "cj-2410080523341607000",
+   "title": "Autumn and Winter Fleece Lined Coat",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2410080523341607000.float.webp"
+  },
+  {
+   "id": "cj-2503270341161609300",
+   "title": "Winter Shirt",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2503270341161609300.float.webp"
+  },
+  {
+   "id": "cj-2508180332111616000",
+   "title": "American Texture Lapel Commuter Coat",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2508180332111616000.float.webp"
+  },
+  {
+   "id": "cj-1833680263889965056",
+   "title": "Winter Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1833680263889965056.float.webp"
+  },
+  {
+   "id": "cj-1733045076311416832",
+   "title": "Casual Cotton Coat",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1733045076311416832.float.webp"
+  },
+  {
+   "id": "cj-E183DB2C-BB86-43F4-B8DC-7CB3B6577370",
+   "title": "Lamb Velvet Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-E183DB2C-BB86-43F4-B8DC-7CB3B6577370.float.webp"
+  },
+  {
+   "id": "cj-06F8A067-1BDB-4CCF-9434-72B4EE9FA6CD",
+   "title": "Casual Loose Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-06F8A067-1BDB-4CCF-9434-72B4EE9FA6CD.float.webp"
+  },
+  {
+   "id": "cj-1456096098962771968",
+   "title": "All-Match Short White Duck Down Hooded Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1456096098962771968.float.webp"
+  },
+  {
+   "id": "cj-BB24400F-818D-4F06-95EE-2FBB904B6C5E",
+   "title": "Slim Fit Plus Down Padded Down Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-BB24400F-818D-4F06-95EE-2FBB904B6C5E.float.webp"
+  },
+  {
+   "id": "cj-1708019264852078592",
+   "title": "Vintage Stand-Up Collar Short Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1708019264852078592.float.webp"
+  },
+  {
+   "id": "cj-2503290154561628300",
+   "title": "Loose Lapels Motorcycle Leather Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2503290154561628300.float.webp"
+  },
+  {
+   "id": "cj-1573639259586834432",
+   "title": "Plush Large Lapel Suit",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1573639259586834432.float.webp"
+  },
+  {
+   "id": "cj-1729344330629910528",
+   "title": "Duck Down Suit",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1729344330629910528.float.webp"
+  },
+  {
+   "id": "cj-1425702993164111872",
+   "title": "Casual PU Leather Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1425702993164111872.float.webp"
+  },
+  {
+   "id": "cj-2411070827301603900",
+   "title": "American Heavy Industry Vintage Overalls Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2411070827301603900.float.webp"
+  },
+  {
+   "id": "cj-0990DBA3-648F-4A65-BA1B-E94955872D01",
+   "title": "Clothing Plus Velvet Padded Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-0990DBA3-648F-4A65-BA1B-E94955872D01.float.webp"
+  },
+  {
+   "id": "cj-BA24F5B8-62AC-4720-A0A9-BB1CFB3448B1",
+   "title": "Windproof and Waterproof All Season Mountaineering Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-BA24F5B8-62AC-4720-A0A9-BB1CFB3448B1.float.webp"
+  },
+  {
+   "id": "cj-2411110358151627900",
+   "title": "Casual Corduroy Short Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2411110358151627900.float.webp"
+  },
+  {
+   "id": "cj-2506270546381618200",
+   "title": "Business Casual Printing Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2506270546381618200.float.webp"
+  },
+  {
+   "id": "cj-1458694098226647040",
+   "title": "Casual Padded Down Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1458694098226647040.float.webp"
+  },
+  {
+   "id": "cj-1756677793804455936",
+   "title": "Denim Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1756677793804455936.float.webp"
+  },
+  {
+   "id": "cj-1716422208341417984",
+   "title": "Retro Casual Loose Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1716422208341417984.float.webp"
+  },
+  {
+   "id": "cj-5CFF8A34-8236-49F1-BDC8-F70754A24091",
+   "title": "Casual Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-5CFF8A34-8236-49F1-BDC8-F70754A24091.float.webp"
+  },
+  {
+   "id": "cj-2411070331141623200",
+   "title": "Retro Casual Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2411070331141623200.float.webp"
+  },
+  {
+   "id": "cj-1783053630657007616",
+   "title": "Thin Baggy Casual Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1783053630657007616.float.webp"
+  },
+  {
+   "id": "cj-F60A9FF0-DDC8-4962-AAA2-CF8F17A09AD3",
+   "title": "Hip Hop Sports Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-F60A9FF0-DDC8-4962-AAA2-CF8F17A09AD3.float.webp"
+  },
+  {
+   "id": "cj-2504200957111617600",
+   "title": "Retro Head Circumference Adjustable Flat Top",
+   "reason": "men casual: hats-and-caps",
+   "cutout": "/cutouts/cj-2504200957111617600.webp"
+  },
+  {
+   "id": "cj-2406220930411603200",
+   "title": "Outdoor Shell Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2406220930411603200.float.webp"
+  },
+  {
+   "id": "cj-2411090823581620900",
+   "title": "Spring Autumn and Winter Soft Shell Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2411090823581620900.float.webp"
+  },
+  {
+   "id": "cj-02B4A387-6617-4DBE-B8C3-5E5D4797A97D",
+   "title": "Wool Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-02B4A387-6617-4DBE-B8C3-5E5D4797A97D.float.webp"
+  },
+  {
+   "id": "cj-1961001274072395778",
+   "title": "Winter Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1961001274072395778.float.webp"
+  },
+  {
+   "id": "cj-1371644463654506496",
+   "title": "Winter Short Padded Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1371644463654506496.float.webp"
+  },
+  {
+   "id": "cj-1425376133175709696",
+   "title": "Hooded Cotton-Padded Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1425376133175709696.float.webp"
+  },
+  {
+   "id": "cj-2412010233071622700",
+   "title": "Brushed Woolen Slim Winter Warm Padded Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-2412010233071622700.float.webp"
+  },
+  {
+   "id": "cj-1384057950729015296",
+   "title": "Chinese Style Cotton-Padded Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1384057950729015296.float.webp"
+  },
+  {
+   "id": "cj-1433242186434088960",
+   "title": "Autumn and Winter Padded Jacket",
+   "reason": "men casual: outerwear-and-jackets",
+   "cutout": "/cutouts/cj-1433242186434088960.float.webp"
+  },
+  {
+   "id": "cj-2507200257271605700",
+   "title": "Loose Multi-Pocket Cargo Pants",
+   "reason": "men casual: bottoms",
+   "cutout": "/cutouts/cj-2507200257271605700.float.webp"
+  },
+  {
+   "id": "cj-2406290646031610300",
+   "title": "Hawaiian Palm Tree Print Short Sleeve Shirt",
+   "reason": "men casual: tops-and-sets",
+   "cutout": "/cutouts/cj-2406290646031610300.float.webp"
+  },
+  {
+   "id": "cj-2505221207531607300",
+   "title": "Casual Loose Plaid Short Sleeve Shirt",
+   "reason": "men casual: tops-and-sets",
+   "cutout": "/cutouts/cj-2505221207531607300.float.webp"
+  },
+  {
+   "id": "cj-C7B2E4A2-D7E4-411B-84CF-13E43984C620",
+   "title": "Plus Fat Plus Size Short Sleeve Shirt",
+   "reason": "men casual: tops-and-sets",
+   "cutout": "/cutouts/cj-C7B2E4A2-D7E4-411B-84CF-13E43984C620.float.webp"
+  },
+  {
+   "id": "cj-2406281409481614400",
+   "title": "Summer Menswear Striped Minimalist Short Sleeve Shirt",
+   "reason": "men casual: tops-and-sets",
+   "cutout": "/cutouts/cj-2406281409481614400.float.webp"
+  },
+  {
+   "id": "cj-1435820582041161728",
+   "title": "Denim Jacket",
+   "reason": "men casual: womens-denim-jackets",
+   "cutout": "/cutouts/cj-1435820582041161728.float.webp"
+  },
+  {
+   "id": "cj-1785159180433756160",
+   "title": "Loose-Fitting Workwear Jacket Lapel Denim Jacket",
+   "reason": "men casual: womens-denim-jackets",
+   "cutout": "/cutouts/cj-1785159180433756160.float.webp"
+  },
+  {
+   "id": "cj-1397079428802154496",
+   "title": "Denim Jacket",
+   "reason": "men casual: womens-denim-jackets",
+   "cutout": "/cutouts/cj-1397079428802154496.float.webp"
+  },
+  {
+   "id": "cj-1427597860312059904",
+   "title": "Vintage Jacket",
+   "reason": "men casual: womens-denim",
+   "cutout": "/cutouts/cj-1427597860312059904.float.webp"
+  },
+  {
+   "id": "cj-2410300619131607200",
+   "title": "Street Trend Casual Slim Fit Denim Top",
+   "reason": "men casual: womens-denim",
+   "cutout": "/cutouts/cj-2410300619131607200.float.webp"
+  },
+  {
+   "id": "cj-1844192333555191808",
+   "title": "Down Jacket",
+   "reason": "men casual: womens-jackets",
+   "cutout": "/cutouts/cj-1844192333555191808.float.webp"
+  },
+  {
+   "id": "cj-1773164626671308800",
+   "title": "Casual Baseball Jacket",
+   "reason": "men casual: womens-jackets",
+   "cutout": "/cutouts/cj-1773164626671308800.float.webp"
+  },
+  {
+   "id": "cj-1659879586475286528",
+   "title": "Multifunctional Chronograph Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1659879586475286528.webp"
+  },
+  {
+   "id": "cj-2601010222101617700",
+   "title": "Stylish Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-2601010222101617700.webp"
+  },
+  {
+   "id": "cj-7BC063E3-E9D5-4D2C-96CE-BC8F245EE739",
+   "title": "Luxury Automatic Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-7BC063E3-E9D5-4D2C-96CE-BC8F245EE739.webp"
+  },
+  {
+   "id": "cj-1499585311456497664",
+   "title": "Quartz Chronograph Waterproof Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1499585311456497664.webp"
+  },
+  {
+   "id": "cj-060A6487-3076-4F4C-8322-69F713EC219F",
+   "title": "Multifunctional Waterproof Silicone Band Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-060A6487-3076-4F4C-8322-69F713EC219F.webp"
+  },
+  {
+   "id": "cj-1357623791961903104",
+   "title": "Sports Sapphire Mirror",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1357623791961903104.webp"
+  },
+  {
+   "id": "cj-1366921468214120448",
+   "title": "Classic Business Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1366921468214120448.webp"
+  },
+  {
+   "id": "cj-1377191920308195328",
+   "title": "Quartz Wood Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1377191920308195328.webp"
+  },
+  {
+   "id": "cj-1389835707320766464",
+   "title": "Business Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1389835707320766464.webp"
+  },
+  {
+   "id": "cj-302DC95F-ACB2-4524-8B16-C435993B6C35",
+   "title": "Corgeut Multi-Function All-Steel Chronograph Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-302DC95F-ACB2-4524-8B16-C435993B6C35.webp"
+  },
+  {
+   "id": "cj-2511241001041600300",
+   "title": "Olevs Luminous Waterproof Business Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-2511241001041600300.webp"
+  },
+  {
+   "id": "cj-1598574649015808000",
+   "title": "Skeleton Three-Eye Waterproof Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1598574649015808000.webp"
+  },
+  {
+   "id": "cj-070CF13A-B689-4FF9-9537-05BFDAF38DB3",
+   "title": "Waterproof Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-070CF13A-B689-4FF9-9537-05BFDAF38DB3.webp"
+  },
+  {
+   "id": "cj-B6A29284-E47F-4D12-881A-02844CE9ED9C",
+   "title": "Waterproof Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-B6A29284-E47F-4D12-881A-02844CE9ED9C.webp"
+  },
+  {
+   "id": "cj-1402844797085028352",
+   "title": "Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1402844797085028352.webp"
+  },
+  {
+   "id": "cj-1394922436939616256",
+   "title": "Bobo Bird Wooden Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1394922436939616256.webp"
+  },
+  {
+   "id": "cj-6147F6F6-242A-4B3F-B3E6-C133D1222010",
+   "title": "Mechanical Steel Belt Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-6147F6F6-242A-4B3F-B3E6-C133D1222010.webp"
+  },
+  {
+   "id": "cj-F77A3D69-CAE5-4879-BD65-39FD2E00435F",
+   "title": "Casual Wooden Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-F77A3D69-CAE5-4879-BD65-39FD2E00435F.webp"
+  },
+  {
+   "id": "cj-1389844268230774784",
+   "title": "Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1389844268230774784.webp"
+  },
+  {
+   "id": "cj-1367040819290312704",
+   "title": "Waterproof Stainless Steel Automatic Casual Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1367040819290312704.webp"
+  },
+  {
+   "id": "cj-1381455922118922240",
+   "title": "Quartz Simple Tide Waterproof Business Leather Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1381455922118922240.webp"
+  },
+  {
+   "id": "cj-1399270262893056000",
+   "title": "Oubaoer Watches Automatic Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1399270262893056000.webp"
+  },
+  {
+   "id": "cj-1448879095625682944",
+   "title": "Wooden Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1448879095625682944.webp"
+  },
+  {
+   "id": "cj-1356872896106074112",
+   "title": "Tourbillon Automatic Skeleton Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1356872896106074112.webp"
+  },
+  {
+   "id": "cj-1435438246543888384",
+   "title": "Stainless Steel Hollow Luminous Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1435438246543888384.webp"
+  },
+  {
+   "id": "cj-1427837050798870528",
+   "title": "Automatic Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1427837050798870528.webp"
+  },
+  {
+   "id": "cj-1395674561487441920",
+   "title": "Alarm Clock Calendar Business Quartz Electronic Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1395674561487441920.webp"
+  },
+  {
+   "id": "cj-22C0DED2-B038-4210-9575-6E0E42E11739",
+   "title": "Waterproof Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-22C0DED2-B038-4210-9575-6E0E42E11739.webp"
+  },
+  {
+   "id": "cj-A4BF8033-A27F-4609-92F5-F19F373EC1FC",
+   "title": "Benyar Waterproof Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-A4BF8033-A27F-4609-92F5-F19F373EC1FC.webp"
+  },
+  {
+   "id": "cj-678BBBD3-818A-47AA-BB5F-6C1DC48FBD02",
+   "title": "Multifunctional Luminous Rose Gold Tape Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-678BBBD3-818A-47AA-BB5F-6C1DC48FBD02.webp"
+  },
+  {
+   "id": "cj-1397404405875216384",
+   "title": "Waterproof Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1397404405875216384.webp"
+  },
+  {
+   "id": "cj-1417029863604359168",
+   "title": "Multifunctional Chronograph Sports Calendar Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1417029863604359168.webp"
+  },
+  {
+   "id": "cj-1417038858092154880",
+   "title": "Business High-End Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1417038858092154880.webp"
+  },
+  {
+   "id": "cj-1477466927751368704",
+   "title": "Steel Belt",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1477466927751368704.webp"
+  },
+  {
+   "id": "cj-1430797858138886144",
+   "title": "Automatic Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1430797858138886144.webp"
+  },
+  {
+   "id": "cj-1416982988352262144",
+   "title": "Blue Chronograph Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1416982988352262144.webp"
+  },
+  {
+   "id": "cj-1492691566131810304",
+   "title": "Minutes Seconds Hands Split Skeleton Business Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1492691566131810304.webp"
+  },
+  {
+   "id": "cj-1416984281280024576",
+   "title": "Multi-Function Calendar Chronograph Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1416984281280024576.webp"
+  },
+  {
+   "id": "cj-1417036829298921472",
+   "title": "Mafengwo Multi-Function Chronograph Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1417036829298921472.webp"
+  },
+  {
+   "id": "cj-E297E841-B16E-4FF4-A518-E1C591C60D8D",
+   "title": "Waterproof Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-E297E841-B16E-4FF4-A518-E1C591C60D8D.webp"
+  },
+  {
+   "id": "cj-1401355939382169600",
+   "title": "Automatic Mechanical Hollow Rose Gold Tape Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1401355939382169600.webp"
+  },
+  {
+   "id": "cj-EC1E22AF-A993-442E-85BE-F42E259C3C11",
+   "title": "Large Dial of Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-EC1E22AF-A993-442E-85BE-F42E259C3C11.webp"
+  },
+  {
+   "id": "cj-6A79C940-E0C7-4D6E-AEF2-E3CDE5895CD9",
+   "title": "Business Casual Stainless Steel Mesh Belt Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-6A79C940-E0C7-4D6E-AEF2-E3CDE5895CD9.webp"
+  },
+  {
+   "id": "cj-1356874136328212480",
+   "title": "Wwoor Watches Top",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1356874136328212480.webp"
+  },
+  {
+   "id": "cj-A6BF51D9-FB4C-4DD3-AD1F-5A5D9CCAF6B4",
+   "title": "Stainless Steel Band Business Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-A6BF51D9-FB4C-4DD3-AD1F-5A5D9CCAF6B4.webp"
+  },
+  {
+   "id": "cj-1366713579843227648",
+   "title": "Multifunctional Skeleton Mechanical Design Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1366713579843227648.webp"
+  },
+  {
+   "id": "cj-05088019-3E8B-4336-AAB7-7475C86F904B",
+   "title": "Vintage Skeleton Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-05088019-3E8B-4336-AAB7-7475C86F904B.webp"
+  },
+  {
+   "id": "cj-1502165139494285312",
+   "title": "Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1502165139494285312.webp"
+  },
+  {
+   "id": "cj-27F922B8-4B2A-4696-8CE9-B713C53DB6F4",
+   "title": "Seven-Hand Steel Band Quartz Waterproof Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-27F922B8-4B2A-4696-8CE9-B713C53DB6F4.webp"
+  },
+  {
+   "id": "cj-1492690590557671424",
+   "title": "Creative Honeycomb Automatic Skeleton Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1492690590557671424.webp"
+  },
+  {
+   "id": "cj-1395917012554878976",
+   "title": "Hollow Steel Band Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1395917012554878976.webp"
+  },
+  {
+   "id": "cj-56431ACE-F2A7-4A91-A53D-F6AE437DE577",
+   "title": "Mechanical Wristwatches Moon Phase Small Seconds Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-56431ACE-F2A7-4A91-A53D-F6AE437DE577.webp"
+  },
+  {
+   "id": "cj-1394110611318771712",
+   "title": "Fully Automatic Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1394110611318771712.webp"
+  },
+  {
+   "id": "cj-1386874370177241088",
+   "title": "Multifunctional Waterproof Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1386874370177241088.webp"
+  },
+  {
+   "id": "cj-B4A92615-CBA7-4326-95FF-7848E34B28B2",
+   "title": "Waterproof Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-B4A92615-CBA7-4326-95FF-7848E34B28B2.webp"
+  },
+  {
+   "id": "cj-5782A06B-FAEA-4A77-A8E1-9967217F65DE",
+   "title": "Automatic Skeleton Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-5782A06B-FAEA-4A77-A8E1-9967217F65DE.webp"
+  },
+  {
+   "id": "cj-D5E6D396-D26E-4151-9FAE-DD8A4D78DA10",
+   "title": "Steel Band Quartz Waterproof Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-D5E6D396-D26E-4151-9FAE-DD8A4D78DA10.webp"
+  },
+  {
+   "id": "cj-9DFC0094-EABE-4BB6-BCB1-E00E17E091BF",
+   "title": "Business Casual Waterproof Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-9DFC0094-EABE-4BB6-BCB1-E00E17E091BF.webp"
+  },
+  {
+   "id": "cj-2189CE11-DD9D-4A42-9082-DDB83D15B425",
+   "title": "Steel Band Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-2189CE11-DD9D-4A42-9082-DDB83D15B425.webp"
+  },
+  {
+   "id": "cj-82DA28AB-E7BD-4708-A62B-E4EDADE608AF",
+   "title": "NARY Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-82DA28AB-E7BD-4708-A62B-E4EDADE608AF.webp"
+  },
+  {
+   "id": "cj-1360864019480711168",
+   "title": "BEN Nevis Skeleton Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1360864019480711168.webp"
+  },
+  {
+   "id": "cj-C11FA7CE-83F5-4E8A-9FAD-9DBCAE010382",
+   "title": "Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-C11FA7CE-83F5-4E8A-9FAD-9DBCAE010382.webp"
+  },
+  {
+   "id": "cj-1394469692596424704",
+   "title": "Casual Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1394469692596424704.webp"
+  },
+  {
+   "id": "cj-1387340020200902656",
+   "title": "Calendar Water Steel Band Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1387340020200902656.webp"
+  },
+  {
+   "id": "cj-7EB465D7-4580-49E7-9E7D-F148E1288CAC",
+   "title": "Gold Skeleton Automatic Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-7EB465D7-4580-49E7-9E7D-F148E1288CAC.webp"
+  },
+  {
+   "id": "cj-9B731005-58B6-4236-B553-D7D51606F6E5",
+   "title": "Six-Pin Quartz Leather Waterproof Casual Luminous Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-9B731005-58B6-4236-B553-D7D51606F6E5.webp"
+  },
+  {
+   "id": "cj-0DAEABF4-259B-48CC-B53A-E907B7992462",
+   "title": "Skeleton Wooden Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-0DAEABF4-259B-48CC-B53A-E907B7992462.webp"
+  },
+  {
+   "id": "cj-1372468556691804160",
+   "title": "Personalized All-Steel Hollow Automatic Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1372468556691804160.webp"
+  },
+  {
+   "id": "cj-2509020625431600100",
+   "title": "Waterproof Calendar Steel Belt",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-2509020625431600100.webp"
+  },
+  {
+   "id": "cj-1381476135610748928",
+   "title": "Simple Quartz Steel Band Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1381476135610748928.webp"
+  },
+  {
+   "id": "cj-1417020635145703424",
+   "title": "Multifunctional Business Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1417020635145703424.webp"
+  },
+  {
+   "id": "cj-1761939565641740288",
+   "title": "Steel Belt",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1761939565641740288.webp"
+  },
+  {
+   "id": "cj-81F357EB-7364-4341-A8FC-2C167A97152B",
+   "title": "Steel Band Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-81F357EB-7364-4341-A8FC-2C167A97152B.webp"
+  },
+  {
+   "id": "cj-1529297515718389760",
+   "title": "Simple Scale Casual Mechanical Steel Strap Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1529297515718389760.webp"
+  },
+  {
+   "id": "cj-1492398450745151488",
+   "title": "Business Hollow Automatic Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1492398450745151488.webp"
+  },
+  {
+   "id": "cj-1404650040861003776",
+   "title": "Business Belt Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1404650040861003776.webp"
+  },
+  {
+   "id": "cj-1376506676433260544",
+   "title": "Sports Waterproof Steel Band Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1376506676433260544.webp"
+  },
+  {
+   "id": "cj-1385102172743667712",
+   "title": "Wwoor Multifunctional Steel Band Six-Hand Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1385102172743667712.webp"
+  },
+  {
+   "id": "cj-1764932899578580992",
+   "title": "Davinova Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1764932899578580992.webp"
+  },
+  {
+   "id": "cj-AC8D4AE5-3511-437D-AA69-8512C36164B0",
+   "title": "Mechanical Skeleton Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-AC8D4AE5-3511-437D-AA69-8512C36164B0.webp"
+  },
+  {
+   "id": "cj-1388702483748098048",
+   "title": "Skeleton Automatic Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1388702483748098048.webp"
+  },
+  {
+   "id": "cj-1394892122200608768",
+   "title": "Luxury Luminous Waterproof Steel Band Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1394892122200608768.webp"
+  },
+  {
+   "id": "cj-1B6495DB-3B82-4913-9B62-F4C8D8697560",
+   "title": "Foreign Hot Hollow Genuine Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1B6495DB-3B82-4913-9B62-F4C8D8697560.webp"
+  },
+  {
+   "id": "cj-1387950522828460032",
+   "title": "Waterproof Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1387950522828460032.webp"
+  },
+  {
+   "id": "cj-E6F48319-2254-4253-ADBE-E4D046EF6C33",
+   "title": "Solid Steel Belt Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-E6F48319-2254-4253-ADBE-E4D046EF6C33.webp"
+  },
+  {
+   "id": "cj-0C8AF76C-AEAF-492B-9FD9-CA0FC826015E",
+   "title": "Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-0C8AF76C-AEAF-492B-9FD9-CA0FC826015E.webp"
+  },
+  {
+   "id": "cj-3A997133-0397-4E77-95F0-3071CD71110A",
+   "title": "Nibosi E-Commerce and Trend Micro Business Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-3A997133-0397-4E77-95F0-3071CD71110A.webp"
+  },
+  {
+   "id": "cj-1380387454380544000",
+   "title": "Wwoor Steel Band Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1380387454380544000.webp"
+  },
+  {
+   "id": "cj-1417024480840126464",
+   "title": "Steel Band Chronograph Waterproof Luminous Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1417024480840126464.webp"
+  },
+  {
+   "id": "cj-A74C15AC-E374-44EF-A806-B80FCA93FC7F",
+   "title": "Skeleton Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-A74C15AC-E374-44EF-A806-B80FCA93FC7F.webp"
+  },
+  {
+   "id": "cj-0C122969-341D-406B-AA53-064DB0D8BE1B",
+   "title": "Trend Skeleton Dial Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-0C122969-341D-406B-AA53-064DB0D8BE1B.webp"
+  },
+  {
+   "id": "cj-D84E860C-32B2-49A4-A437-59465161BFA1",
+   "title": "Classic Skeleton Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-D84E860C-32B2-49A4-A437-59465161BFA1.webp"
+  },
+  {
+   "id": "cj-5D1BE1A5-FD0B-496F-BC83-79D082AEC6C3",
+   "title": "Large Dial Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-5D1BE1A5-FD0B-496F-BC83-79D082AEC6C3.webp"
+  },
+  {
+   "id": "cj-39530A7D-F049-469D-9C98-92F11E39D449",
+   "title": "Automatic Skeleton Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-39530A7D-F049-469D-9C98-92F11E39D449.webp"
+  },
+  {
+   "id": "cj-32D43A84-CAA8-41B1-8575-8122956A2E63",
+   "title": "Simple Canvas Strap Wooden Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-32D43A84-CAA8-41B1-8575-8122956A2E63.webp"
+  },
+  {
+   "id": "cj-1405710024201867264",
+   "title": "Luxury Wood Stainless Steel Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1405710024201867264.webp"
+  },
+  {
+   "id": "cj-4F974DF0-813A-4379-BDDB-0937BCC1708D",
+   "title": "Watch Chronograph Sport Watches Top",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-4F974DF0-813A-4379-BDDB-0937BCC1708D.webp"
+  },
+  {
+   "id": "cj-2501071317471613100",
+   "title": "Sheet Plate Barrel-Shaped Waterproof Luminous Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-2501071317471613100.webp"
+  },
+  {
+   "id": "cj-B1C6C5D4-B373-4B75-A330-830A32832071",
+   "title": "Engraved Kat-Wach High-End Sports Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-B1C6C5D4-B373-4B75-A330-830A32832071.webp"
+  },
+  {
+   "id": "cj-1379636108568170496",
+   "title": "Casual Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1379636108568170496.webp"
+  },
+  {
+   "id": "cj-1381495368965033984",
+   "title": "Benyar Binya Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1381495368965033984.webp"
+  },
+  {
+   "id": "cj-1417009048158605312",
+   "title": "Timekeeping Waterproof Multi-Functional Leather Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1417009048158605312.webp"
+  },
+  {
+   "id": "cj-34ED0358-E841-4EC4-9A6F-764F81388577",
+   "title": "Quartz Hour Analog Digital LED Sports Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-34ED0358-E841-4EC4-9A6F-764F81388577.webp"
+  },
+  {
+   "id": "cj-1432916474271502336",
+   "title": "Double Movement Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1432916474271502336.webp"
+  },
+  {
+   "id": "cj-1444991928109240320",
+   "title": "Military Wrist Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1444991928109240320.webp"
+  },
+  {
+   "id": "cj-1390144885180469248",
+   "title": "Minifix Fox Mf0349g Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1390144885180469248.webp"
+  },
+  {
+   "id": "cj-1592110252726693888",
+   "title": "Multifunctional Chronographe Waterproof Luminous Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1592110252726693888.webp"
+  },
+  {
+   "id": "cj-1392676098311065600",
+   "title": "Bobo Bird Wood Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1392676098311065600.webp"
+  },
+  {
+   "id": "cj-2505310313531629400",
+   "title": "Multi-Functional Star Timing Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-2505310313531629400.webp"
+  },
+  {
+   "id": "cj-1633628710735720448",
+   "title": "Multifunctional Run Second Quartz Waterproof Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1633628710735720448.webp"
+  },
+  {
+   "id": "cj-2509101307261625000",
+   "title": "Multifunction Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-2509101307261625000.webp"
+  },
+  {
+   "id": "cj-1387219213294374912",
+   "title": "Watch Waterproof Quartz Belt",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1387219213294374912.webp"
+  },
+  {
+   "id": "cj-1593142147396677632",
+   "title": "Waterproof Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1593142147396677632.webp"
+  },
+  {
+   "id": "cj-46F6A123-130D-45D8-8ED0-BA7DCE3E49E1",
+   "title": "Stainless Steel Mesh Belt",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-46F6A123-130D-45D8-8ED0-BA7DCE3E49E1.webp"
+  },
+  {
+   "id": "cj-1750386989540585472",
+   "title": "Business Casual Steel Belt",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1750386989540585472.webp"
+  },
+  {
+   "id": "cj-29A81B5E-78B6-4951-B90C-FCF4932BF6E9",
+   "title": "Silicone Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-29A81B5E-78B6-4951-B90C-FCF4932BF6E9.webp"
+  },
+  {
+   "id": "cj-1781664292111130624",
+   "title": "Square Hollow Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1781664292111130624.webp"
+  },
+  {
+   "id": "cj-1381483143369986048",
+   "title": "Multifunctional Sports Waterproof Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1381483143369986048.webp"
+  },
+  {
+   "id": "cj-1713752056747532288",
+   "title": "Multifunctional Business Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1713752056747532288.webp"
+  },
+  {
+   "id": "cj-1705486034676486144",
+   "title": "Sports Waterproof Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1705486034676486144.webp"
+  },
+  {
+   "id": "cj-2603160511051614000",
+   "title": "Multifunctional Waterproof Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-2603160511051614000.webp"
+  },
+  {
+   "id": "cj-6C337C43-8C03-41E2-9904-B5380FE1295B",
+   "title": "Silicone Band Waterproof Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-6C337C43-8C03-41E2-9904-B5380FE1295B.webp"
+  },
+  {
+   "id": "cj-2508190549151604700",
+   "title": "Quartz Sports Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-2508190549151604700.webp"
+  },
+  {
+   "id": "cj-1640631280066899968",
+   "title": "Single Calendar Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1640631280066899968.webp"
+  },
+  {
+   "id": "cj-A2FBD4C2-9FB1-4300-A2BD-3566CE22F9B2",
+   "title": "Casual Business Waterproof Belt Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-A2FBD4C2-9FB1-4300-A2BD-3566CE22F9B2.webp"
+  },
+  {
+   "id": "cj-1580102929233752064",
+   "title": "Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1580102929233752064.webp"
+  },
+  {
+   "id": "cj-288D397F-105D-498A-92A4-F0D6E283325E",
+   "title": "Detectivetevise Automatic Table Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-288D397F-105D-498A-92A4-F0D6E283325E.webp"
+  },
+  {
+   "id": "cj-1794904351308263424",
+   "title": "Automatic Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1794904351308263424.webp"
+  },
+  {
+   "id": "cj-1744991392788647936",
+   "title": "Digital Calendar Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1744991392788647936.webp"
+  },
+  {
+   "id": "cj-47925120-2E59-4918-AFB3-8089FB22F165",
+   "title": "Multifunctional Waterproof Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-47925120-2E59-4918-AFB3-8089FB22F165.webp"
+  },
+  {
+   "id": "cj-2603240954271616300",
+   "title": "Openwork Mechanical Wooden Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-2603240954271616300.webp"
+  },
+  {
+   "id": "cj-1481452952165158912",
+   "title": "Automatic Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1481452952165158912.webp"
+  },
+  {
+   "id": "cj-1710849945449799680",
+   "title": "Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1710849945449799680.webp"
+  },
+  {
+   "id": "cj-1380392927116791808",
+   "title": "Ailang Multi Function Automatic Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1380392927116791808.webp"
+  },
+  {
+   "id": "cj-2508250633541628000",
+   "title": "Wood Quartz Pointer Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-2508250633541628000.webp"
+  },
+  {
+   "id": "cj-1699747129985605632",
+   "title": "Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1699747129985605632.webp"
+  },
+  {
+   "id": "cj-1719878209510060032",
+   "title": "Watch Business Quartz Belt",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1719878209510060032.webp"
+  },
+  {
+   "id": "cj-1378659603499323392",
+   "title": "Wooden Chronograph Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1378659603499323392.webp"
+  },
+  {
+   "id": "cj-2511120313361625100",
+   "title": "Automatic Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-2511120313361625100.webp"
+  },
+  {
+   "id": "cj-1747835832184086528",
+   "title": "Starking Star Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1747835832184086528.webp"
+  },
+  {
+   "id": "cj-1455357783858876416",
+   "title": "Diamond Automatic Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1455357783858876416.webp"
+  },
+  {
+   "id": "cj-88932F81-C55C-40E2-83B6-A68462B0EA91",
+   "title": "Quartz Sandalwood Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-88932F81-C55C-40E2-83B6-A68462B0EA91.webp"
+  },
+  {
+   "id": "cj-2411200629201604000",
+   "title": "Multi-Function Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-2411200629201604000.webp"
+  },
+  {
+   "id": "cj-3C45ED06-FB67-467F-9EB2-3DA7F22D08B0",
+   "title": "Multifunctional Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-3C45ED06-FB67-467F-9EB2-3DA7F22D08B0.webp"
+  },
+  {
+   "id": "cj-E8C5C5C5-CB4E-413A-8978-503216F3B3DD",
+   "title": "Luxury Watches Chronograph Sport Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-E8C5C5C5-CB4E-413A-8978-503216F3B3DD.webp"
+  },
+  {
+   "id": "cj-1422106574381518848",
+   "title": "Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1422106574381518848.webp"
+  },
+  {
+   "id": "cj-73EA6B02-255D-4701-8D24-CD8A90FBB82F",
+   "title": "Retro Diving Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-73EA6B02-255D-4701-8D24-CD8A90FBB82F.webp"
+  },
+  {
+   "id": "cj-1D7B129D-CEE8-4159-9B55-6C58ED2A9F75",
+   "title": "Waterproof Quartz Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1D7B129D-CEE8-4159-9B55-6C58ED2A9F75.webp"
+  },
+  {
+   "id": "cj-F67576ED-5DCA-4B61-B353-648FB301C47A",
+   "title": "Wooden Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-F67576ED-5DCA-4B61-B353-648FB301C47A.webp"
+  },
+  {
+   "id": "cj-1417015755718922240",
+   "title": "Multifunctional Sports Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-1417015755718922240.webp"
+  },
+  {
+   "id": "cj-CBD21ECF-4061-43BB-95F8-705742545C90",
+   "title": "Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-CBD21ECF-4061-43BB-95F8-705742545C90.webp"
+  },
+  {
+   "id": "cj-C2CBE60E-3D07-4C30-BB94-201EECB18EA6",
+   "title": "Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-C2CBE60E-3D07-4C30-BB94-201EECB18EA6.webp"
+  },
+  {
+   "id": "cj-220B5917-F1E5-4961-B2C2-7AD4E9D70980",
+   "title": "Mechanical Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-220B5917-F1E5-4961-B2C2-7AD4E9D70980.webp"
+  },
+  {
+   "id": "cj-C95728B8-B952-4621-A538-C77BB5136A83",
+   "title": "Sports Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-C95728B8-B952-4621-A538-C77BB5136A83.webp"
+  },
+  {
+   "id": "cj-82D89233-01BB-4A62-A3EF-E01F16DF7AC2",
+   "title": "''S Watch",
+   "reason": "men watch outside best 30",
+   "cutout": "/cutouts/cj-82D89233-01BB-4A62-A3EF-E01F16DF7AC2.webp"
+  }
+ ]
+}
